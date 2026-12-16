@@ -1,0 +1,53 @@
+/* The USB interrupt handler dispatches using signed offsets relative to
+ * each table's first byte. Both addresses below are BIN offsets, so the
+ * 0x13000 flash origin cancels. Branch targets are internal basic blocks,
+ * not independently callable functions. */
+#include <stdint.h>
+enum {
+    USB_TOKEN_BASE=0x44870, STANDARD_BASE=0x44904,
+    HID_BASE=0x44934, DESCRIPTOR_BASE=0x44964,
+    IRQ_DONE=0x16d36, REQUEST_COMPLETE=0x16df0,
+    REQUEST_UNSUPPORTED=0x170fa, DESCRIPTOR_UNSUPPORTED=0x170e2
+};
+enum standard_request {
+    GET_STATUS=0, CLEAR_FEATURE=1, SET_FEATURE=3, SET_ADDRESS=5,
+    GET_DESCRIPTOR=6, GET_CONFIGURATION=8, SET_CONFIGURATION=9,
+    GET_INTERFACE=10, SET_INTERFACE=11
+};
+enum hid_request {
+    GET_REPORT=1, GET_IDLE=2, GET_PROTOCOL=3, SET_REPORT=9, SET_IDLE=10, SET_PROTOCOL=11
+};
+enum descriptor_type { DEVICE=1, CONFIGURATION=2, STRING=3, HID=0x21, REPORT=0x22 };
+enum token { OUT_TOKEN=0, IN_TOKEN=0x20 };
+#define TOKEN(handler) ((handler) - USB_TOKEN_BASE)
+const int32_t usb_token_targets[37] = {
+    [OUT_TOKEN + 0]=TOKEN(0x16eac), [OUT_TOKEN + 1]=TOKEN(0x16ed6),
+    [OUT_TOKEN + 2]=TOKEN(0x16ef8), [OUT_TOKEN + 3]=TOKEN(0x16f1a),
+    [OUT_TOKEN + 4]=TOKEN(0x16e7c), [5 ... 31]=TOKEN(IRQ_DONE),
+    [IN_TOKEN + 0]=TOKEN(0x16d0c), [IN_TOKEN + 1]=TOKEN(0x16f3c),
+    [IN_TOKEN + 2]=TOKEN(0x16f62), [IN_TOKEN + 3]=TOKEN(0x16f88),
+    [IN_TOKEN + 4]=TOKEN(0x16fae)
+};
+#define STANDARD(handler) ((handler) - STANDARD_BASE)
+const int32_t usb_standard_targets[12] = {
+    [GET_STATUS]=STANDARD(0x17022), [CLEAR_FEATURE]=STANDARD(0x170b6),
+    [2]=STANDARD(REQUEST_UNSUPPORTED), [SET_FEATURE]=STANDARD(0x1708a),
+    [4]=STANDARD(REQUEST_UNSUPPORTED), [SET_ADDRESS]=STANDARD(0x17080),
+    [GET_DESCRIPTOR]=STANDARD(0x17054), [7]=STANDARD(REQUEST_UNSUPPORTED),
+    [GET_CONFIGURATION]=STANDARD(0x1700e), [SET_CONFIGURATION]=STANDARD(0x17004),
+    [GET_INTERFACE]=STANDARD(0x16ff2), [SET_INTERFACE]=STANDARD(REQUEST_COMPLETE)
+};
+#define CLASS(handler) ((handler) - HID_BASE)
+const int32_t usb_hid_targets[12] = {
+    [0]=CLASS(REQUEST_UNSUPPORTED), [GET_REPORT]=CLASS(REQUEST_UNSUPPORTED),
+    [GET_IDLE]=CLASS(0x17166), [GET_PROTOCOL]=CLASS(0x17146),
+    [4 ... 8]=CLASS(REQUEST_UNSUPPORTED), [SET_REPORT]=CLASS(REQUEST_COMPLETE),
+    [SET_IDLE]=CLASS(0x1712a), [SET_PROTOCOL]=CLASS(0x1710e)
+};
+#define TYPE(handler) ((handler) - DESCRIPTOR_BASE)
+const int32_t usb_descriptor_targets[35] = {
+    [0]=TYPE(DESCRIPTOR_UNSUPPORTED), [DEVICE]=TYPE(0x171fa),
+    [CONFIGURATION]=TYPE(0x171e4), [STRING]=TYPE(0x17186),
+    [4 ... 32]=TYPE(DESCRIPTOR_UNSUPPORTED),
+    [HID]=TYPE(0x1722c), [REPORT]=TYPE(0x1720e)
+};

@@ -1,0 +1,1644 @@
+address	offset	symbol	source	original	entry	with_helpers	free	helpers
+000154ce	024ce	memset	runtime.c	168	82	152	16	bond.o/.text.add_identity
+00015576	02576	read_item_u8	profile_io.c	30	30	30	0	
+00015594	02594	read_item_u16	profile_io.c	30	30	30	0	
+000155b2	025b2	read_item_u32	profile_io.c	24	24	24	0	
+000155ca	025ca	update_changed_region	profile_io.c	110	106	106	4	
+00015638	02638	update_nv_byte	profile_io.c	62	62	62	0	
+00015676	02676	update_nv_half	profile_io.c	62	62	62	0	
+000156b4	026b4	update_nv_word	profile_io.c	52	52	52	0	
+000156e8	026e8	wait_for_contacts	key_devices.c	12	12	12	0	
+000156f4	026f4	configure_contact	encoder.c	60	42	42	18	
+00015730	02730	read_contact	encoder.c	32	22	22	10	
+00015750	02750	encoder_ready_default	callbacks.c	2	2	2	0	
+00015752	02752	initialize_contacts	encoder.c	110	48	48	62	
+000157c0	027c0	sample_encoder	encoder.c	222	118	118	104	
+0001589e	0289e	led_pwm	lighting.c	168	110	168	0	lighting.o/.text.pulse
+00015946	02946	read_led_frame	pwm.c	146	134	134	12	
+000159d8	029d8	fill_led_frame	pwm.c	196	56	84	112	pwm.o/.text.write_register
+00015a9c	02a9c	fill_key_lights	pwm.c	196	56	182	14	pwm.o/.text.write_block,keyboard_task.o/.text.cancel_event
+00015b60	02b60	flush_led_frame	pwm.c	174	90	152	22	pwm.o/.text.enable_led_power
+00015c0e	02c0e	initialize_led_chip	pwm.c	632	176	552	80	l2cap.o/.text.apply_init_l2cap
+00015e86	02e86	initialize_led_drivers	pwm.c	74	36	36	38	
+00015ed0	02ed0	set_led_drive	pwm.c	640	190	190	450	
+00016150	03150	process_input	input.c	72	72	72	0	
+00016198	03198	begin_tap	key_controls.c	16	16	16	0	
+000161a8	031a8	key_down	keys.c	228	222	222	6	
+0001628c	0328c	key_up	keys.c	156	146	146	10	
+00016328	03328	mods_down	key_controls.c	20	4	16	4	key_controls.o/.text.apply_layer_index
+0001633c	0333c	mods_up	key_controls.c	20	4	16	4	key_controls.o/.text.apply_layer_flags
+00016350	03350	dispatch_action	actions.c	1182	1126	1126	56	
+000167ee	037ee	clear_input_reports	key_controls.c	44	4	34	10	key_controls.o/.text.apply_unlatch_b
+0001681a	0381a	is_tap_key	actions.c	112	90	90	22	
+0001688a	0388a	observe_timeout	key_hooks.c	2	2	2	0	
+0001688c	0388c	observe_record	key_hooks.c	2	2	2	0	
+0001688e	0388e	default_base_layers	key_hooks.c	2	2	2	0	
+00016890	03890	layer_filter	key_hooks.c	2	2	2	0	
+00016892	03892	pre_layer	key_hooks.c	2	2	2	0	
+00016894	03894	set_layer_bits	key_controls.c	16	4	4	12	
+000168a4	038a4	add_base	actions.c	30	8	8	22	
+000168c2	038c2	retain_base	actions.c	30	8	8	22	
+000168e0	038e0	toggle_base	actions.c	30	8	8	22	
+000168fe	038fe	default_active_layers	key_hooks.c	2	2	2	0	
+00016900	03900	key_filter	key_hooks.c	2	2	2	0	
+00016902	03902	set_active_bits	key_controls.c	30	4	4	26	
+00016920	03920	reset_layers	key_controls.c	32	6	26	6	key_controls.o/.text.apply_has_layer_flags
+00016940	03940	select_only_layer	key_controls.c	40	14	14	26	
+00016968	03968	activate_layer	actions.c	46	12	32	14	actions.o/.text.change_latch
+00016996	03996	deactivate_layer	actions.c	46	16	16	30	
+000169c4	039c4	toggle_layer	actions.c	46	12	12	34	
+000169f2	039f2	enable_key_bits	key_controls.c	36	10	24	12	key_controls.o/.text.apply_modifiers
+00016a16	03a16	retain_key_bits	key_controls.c	36	10	24	12	key_controls.o/.text.apply_clear_extra_modifiers
+00016a3a	03a3a	toggle_key_bits	key_controls.c	36	10	10	26	
+00016a5e	03a5e	pre_action	key_hooks.c	2	2	2	0	
+00016a60	03a60	remember_layer	keymap.c	250	78	78	172	
+00016b5a	03b5a	remembered_layer	keymap.c	174	62	118	56	keymap.o/.text.event_layer
+00016c08	03c08	resolve_action	keymap.c	576	22	22	554	
+00016e48	03e48	select_layer	keymap.c	252	88	162	90	keymap.o/.text.plane_group
+00016f44	03f44	live_action	actions.c	260	18	242	18	actions.o/.text.current_key,init_hooks.o/.text.activate_latched_layer,actions.o/.text.consume_latch
+00017048	04048	highest_active_layer	key_controls.c	14	4	4	10	
+00017056	04056	find_queued_release	tapping.c	196	138	190	6	tapping.o/.text.memcpy
+0001711a	0411a	process_tap	tapping.c	1124	616	1068	56	tapping.o/.text.start_tap,tapping.o/.text.observe_queue,tapping.o/.text.confirm_tap,tapping.o/.text.end_tap
+0001757e	0457e	handle_record	tapping.c	272	178	178	94	
+0001768e	0468e	layer_index	key_controls.c	8	4	4	4	
+00017696	04696	layer_flags	key_controls.c	8	4	4	4	
+0001769e	0469e	has_layer_flags	key_controls.c	12	4	4	8	
+000176aa	046aa	modifiers	key_controls.c	6	4	4	2	
+000176b0	046b0	add_modifiers	key_controls.c	16	12	12	4	
+000176c0	046c0	remove_modifiers	key_controls.c	20	16	16	4	
+000176d4	046d4	clear_modifiers	key_controls.c	6	4	4	2	
+000176da	046da	add_extra_modifiers	key_controls.c	16	12	12	4	
+000176ea	046ea	remove_extra_modifiers	key_controls.c	20	16	16	4	
+000176fe	046fe	clear_extra_modifiers	key_controls.c	6	4	4	2	
+00017704	04704	latch_default	callbacks.c	2	2	2	0	
+00017706	04706	latch_a_hook	key_hooks.c	2	2	2	0	
+00017708	04708	unlatch_a	init_hooks.c	26	4	4	22	
+00017722	04722	default_latch_change	key_hooks.c	2	2	2	0	
+00017724	04724	latch_changed	key_hooks.c	2	2	2	0	
+00017726	04726	latch_b	actions.c	24	16	16	8	
+0001773e	0473e	unlatch_b	key_controls.c	26	4	4	22	
+00017758	04758	active_alt	actions.c	58	38	38	20	
+00017792	04792	flush_primary	keys.c	154	80	150	4	report_dispatch.o/.text.send_usage
+0001782c	0482c	flush_keys	keys.c	168	96	144	24	keys.o/.text.bitmap_selected
+000178d4	048d4	layer_default	callbacks.c	2	2	2	0	
+000178d6	048d6	key_hook	key_hooks.c	2	2	2	0	
+000178d8	048d8	arm_layer	init_hooks.c	44	4	40	4	board_services.o/.text.apply_battery_resample
+00017904	04904	clear_layer_flags	key_controls.c	58	4	40	18	key_controls.o/.text.apply_set_active_bits
+0001793e	0493e	toggle_one_shot	actions.c	98	28	28	70	
+000179a0	049a0	enable_one_shot	actions.c	92	14	68	24	actions.o/.text.previous_key.isra.0
+000179fc	049fc	disable_one_shot	actions.c	92	14	86	6	encoder.o/.text.reset_turn_queue
+00017a58	04a58	accept_keycode	key_hooks.c	4	4	4	0	
+00017a5c	04a5c	final_filter	key_hooks.c	4	4	4	0	
+00017a60	04a60	filter_record	keymap.c	94	40	86	8	hci_commands.o/.text.apply_hci_connection_update
+00017abe	04abe	finish_action	actions.c	62	30	30	32	
+00017afc	04afc	sleep_hook	key_hooks.c	4	4	4	0	
+00017b00	04b00	command_reset	key_controls.c	34	34	34	0	
+00017b22	04b22	reset_from_key	key_controls.c	34	34	34	0	
+00017b44	04b44	allow_action	actions.c	334	258	258	76	
+00017c92	04c92	highest_bit8	options.c	46	38	38	8	
+00017cc0	04cc0	quick_grb	lighting.c	210	4	178	32	lighting.o/.text.random_light,lighting.o/.text.flagged
+00017d92	04d92	grb_to_hsv	colors.c	388	316	316	72	
+00017f16	04f16	hsv_to_grb	colors.c	292	242	262	30	colors.o/.srodata.cst4
+0001803a	0503a	dispatch_command	pointer.c	324	292	292	32	
+0001817e	0517e	command_hook	key_hooks.c	4	4	4	0	
+00018182	05182	console_hook	key_hooks.c	4	4	4	0	
+00018186	05186	handle_command	pointer.c	440	364	428	12	pointer.o/.text.wheel_step
+0001833e	0533e	initialize_debounce	key_devices.c	64	4	56	8	gatt_server.o/.text.apply_hid_init_gatt
+0001837e	0537e	debounce	matrix.c	1354	318	318	1036	
+000188c8	058c8	read_factory_layers	profile_defaults.c	252	200	250	2	keyboard_task.o/.text.read_transport_marker
+000189c4	059c4	write_saved_layers	profile_defaults.c	412	168	168	244	
+00018b60	05b60	read_saved_layers	profile_defaults.c	444	176	176	268	
+00018d1c	05d1c	initialize_keymap	profile_defaults.c	262	156	242	20	profile_defaults.o/.text.restore_encoder
+00018e22	05e22	restore_keymap	profile_defaults.c	348	180	310	38	profile_defaults.o/.text.restore_profile
+00018f7e	05f7e	reset_layer_range	profile_defaults.c	312	186	308	4	profile_defaults.o/.text.update_code,keyboard_task.o/.text.schedule_sleep,profile_defaults.o/.text.read_storage
+000190b6	060b6	matrix_keycode	keymap.c	94	90	90	4	
+00019114	06114	encoder_keycode	keymap.c	98	78	78	20	
+00019176	06176	clear_macro_banks	priority.c	78	68	68	10	
+000191c4	061c4	read_macro_region	priority.c	106	28	28	78	
+0001922e	0622e	cfg_macro_write	profile_io.c	30	30	30	0	
+0001924c	0624c	start_macro	priority.c	138	130	130	8	
+000192d6	062d6	play_macro_event	priority.c	138	92	92	46	
+00019360	06360	swap_profile_rows	priority.c	124	104	104	20	
+000193dc	063dc	cfg_clear_pairs	profile_io.c	126	16	16	110	
+0001945a	0645a	cfg_save_pairs	profile_io.c	32	32	32	0	
+0001947a	0647a	read_priority_region	priority.c	108	16	16	92	
+000194e6	064e6	priority_down	priority.c	300	224	224	76	
+00019612	06612	priority_up	priority.c	222	158	158	64	
+000196f0	066f0	cfg_clear_actions	profile_io.c	126	16	26	100	profile_io.o/.text.apply_set_key_table
+0001976e	0676e	cfg_save_actions	profile_io.c	32	32	32	0	
+0001978e	0678e	read_action_region	priority.c	108	16	16	92	
+000197fa	067fa	poll_timers	timers.c	1122	352	622	500	timers.o/.text.deliver_timer
+00019c5c	06c5c	release_timer	timers.c	328	160	234	94	timers.o/.text.load_timer
+00019da4	06da4	extension_7f40	timers.c	184	148	148	36	
+00019e5c	06e5c	cfg_clear_slots	profile_io.c	126	16	16	110	
+00019eda	06eda	cfg_save_slots	profile_io.c	32	32	32	0	
+00019efa	06efa	read_slot_window	priority.c	108	16	16	92	
+00019f66	06f66	toggle_slot	state.c	298	226	226	72	
+0001a090	07090	extension_7f80	state.c	62	52	52	10	
+0001a0ce	070ce	profile_defaults_applied	key_hooks.c	2	2	2	0	
+0001a0d0	070d0	profile_hook	key_hooks.c	4	2	2	2	
+0001a0d4	070d4	reset_options	profile_io.c	22	22	22	0	
+0001a0ea	070ea	profile_probe	profile_io.c	36	36	36	0	
+0001a10e	0710e	read_input_flags	profile_io.c	6	6	6	0	
+0001a114	07114	read_base_layers	profile_io.c	6	6	6	0	
+0001a11a	0711a	read_key_options	profile_io.c	6	6	6	0	
+0001a120	07120	save_key_options	profile_io.c	8	8	8	0	
+0001a128	07128	save_option_14	profile_io.c	8	8	8	0	
+0001a130	07130	clear_profile_data	state.c	90	80	80	10	
+0001a18a	0718a	clear_layout	profile_io.c	46	46	46	0	
+0001a1b8	071b8	initialize_settings	state.c	154	146	146	8	
+0001a252	07252	init_hook	profile_io.c	4	2	2	2	
+0001a256	07256	encoder_enabled	key_hooks.c	2	2	2	0	
+0001a258	07258	initialize_encoder	encoder.c	28	16	16	12	
+0001a274	07274	drain_encoder	input.c	350	218	302	48	init_hooks.o/.text.reset_matrix_scanner
+0001a3d2	073d2	queue_turn	encoder.c	64	2	32	32	encoder.o/.text.read_pair
+0001a412	07412	post_profile	key_hooks.c	2	2	2	0	
+0001a414	07414	startup_default	callbacks.c	2	2	2	0	
+0001a416	07416	start_hook	key_hooks.c	4	2	2	2	
+0001a41a	0741a	scan_enabled	key_hooks.c	4	4	4	0	
+0001a41e	0741e	prepare_inputs	init_hooks.c	32	28	28	4	
+0001a43e	0743e	effects_enabled	key_hooks.c	4	4	4	0	
+0001a442	07442	dispatch_enabled	key_hooks.c	4	2	2	2	
+0001a446	07446	input_service_hook	key_hooks.c	2	2	2	0	
+0001a448	07448	run_input_services	key_controls.c	20	18	18	2	
+0001a45c	0745c	initialize_key_input	options.c	98	36	36	62	
+0001a4be	074be	poll_inputs	input.c	1136	314	456	680	input.o/.text.emit
+0001a92e	0792e	remap_key	actions.c	364	276	346	18	encoder.o/.text.enqueue_direction
+0001aa9a	07a9a	remap_modifier_bits	key_controls.c	150	96	138	12	key_controls.o/.text.apply_mods_down,key_controls.o/.text.apply_clear_modifiers
+0001ab30	07b30	translate_action	actions.c	660	428	580	80	actions.o/.text.basic_action
+0001adc4	07dc4	profile_keycode	keymap.c	82	52	52	30	
+0001ae16	07e16	layer_action	keymap.c	22	16	16	6	
+0001ae2c	07e2c	factory_keycode	profile_io.c	60	60	60	0	
+0001ae68	07e68	factory_encoder	profile_io.c	40	38	38	2	
+0001ae90	07e90	before_led_update	key_hooks.c	2	2	2	0	
+0001ae92	07e92	allow_led_update	key_hooks.c	4	4	4	0	
+0001ae96	07e96	display_host_leds	key_hooks.c	2	2	2	0	
+0001ae98	07e98	apply_led_state	key_devices.c	48	32	32	16	
+0001aec8	07ec8	post_layer_hook	key_hooks.c	2	2	2	0	
+0001aeca	07eca	refresh_lights	key_devices.c	24	16	16	8	
+0001aee2	07ee2	update_host_leds	key_devices.c	56	4	38	18	key_devices.o/.text.apply_toggle_lamp
+0001af1a	07f1a	host_led_override	key_hooks.c	4	4	4	0	
+0001af1e	07f1e	set_key_table	profile_io.c	6	4	4	2	
+0001af24	07f24	reset_input_transport	key_controls.c	20	20	20	0	
+0001af38	07f38	matrix_pins_init	matrix.c	368	146	312	56	smp_task.o/.text.accept_random
+0001b0a8	080a8	read_matrix_row	matrix.c	368	230	230	138	
+0001b218	08218	initialize_matrix	init_hooks.c	52	4	34	18	init_hooks.o/.text.clear_latched_modifiers
+0001b24c	0824c	scan_matrix	key_devices.c	110	4	104	6	key_devices.o/.text.apply_send_pointer,key_devices.o/.text.apply_cfg_saturation,key_devices.o/.text.apply_cfg_get_value
+0001b2ba	082ba	matrix_default	callbacks.c	2	2	2	0	
+0001b2bc	082bc	matrix_hook	key_hooks.c	4	2	2	2	
+0001b2c0	082c0	matrix_scan_complete	key_hooks.c	2	2	2	0	
+0001b2c2	082c2	matrix_tick_hook	key_hooks.c	4	2	2	2	
+0001b2c6	082c6	scan_lookup	key_devices.c	14	4	4	10	
+0001b2d4	082d4	before_keys	key_hooks.c	2	2	2	0	
+0001b2d6	082d6	row_release_delay	key_devices.c	10	10	10	0	
+0001b2e0	082e0	settle_pins	key_devices.c	6	6	6	0	
+0001b2e6	082e6	after_row	key_devices.c	4	2	2	2	
+0001b2ea	082ea	cursor_step	pointer.c	102	16	88	14	pointer.o/.text.adjust_setting,pointer.o/.text.toggle_channel
+0001b350	08350	poll_pointer	pointer.c	870	472	808	62	pointer.o/.text.step,pointer.o/.text.release_direction,hid_task.o/.text.apply_hid_task_init
+0001b6b6	086b6	pointer_down	pointer.c	684	294	294	390	
+0001b962	08962	pointer_up	pointer.c	326	272	326	0	pointer.o/.text.delta
+0001baa8	08aa8	send_pointer	key_devices.c	60	4	56	4	key_devices.o/.text.apply_persist_lighting,key_devices.o/.text.apply_cfg_hue
+0001bae4	08ae4	release_pointer	key_devices.c	26	22	22	4	
+0001bafe	08afe	profile_signature_valid	profile_io.c	58	58	58	0	
+0001bb38	08b38	set_profile_signature	profile_io.c	82	64	64	18	
+0001bb8a	08b8a	profile_begin	key_hooks.c	2	2	2	0	
+0001bb8c	08b8c	profile_options	key_hooks.c	2	2	2	0	
+0001bb8e	08b8e	reset_profile	profile_defaults.c	96	6	70	26	profile_defaults.o/.text.storage_pair
+0001bbee	08bee	load_profile	profile_defaults.c	162	76	162	0	keyboard_task.o/.text.input_pin
+0001bc90	08c90	macro_key	key_controls.c	58	54	54	4	
+0001bcca	08cca	cfg_filter	key_hooks.c	4	4	4	0	
+0001bcce	08cce	scan_postprocess	key_controls.c	4	4	4	0	
+0001bcd2	08cd2	option_key	options.c	706	154	350	356	options.o/.text.apply_input_settings,options.o/.rodata.adjustments
+0001bf94	08f94	select_callback	key_controls.c	10	6	6	4	
+0001bf9e	08f9e	lighting_key	options.c	362	134	330	32	options.o/.rodata.options,keyboard_task.o/.text.queue_command
+0001c108	09108	radial_hsv	lighting.c	328	160	312	16	lighting.o/.text.solid.isra.0
+0001c250	09250	effect_grb	lighting.c	8	2	2	6	
+0001c258	09258	gradient_slice	lighting.c	362	212	324	38	lighting.o/.text.load_lighting_settings
+0001c3c2	093c2	solid_slice	lighting.c	256	22	22	234	
+0001c4c2	094c2	breathe_slice	lighting.c	432	134	432	0	lighting.o/.text.convert_fast,lighting.o/.text.vivid
+0001c672	09672	sparkle_slice	lighting.c	698	252	252	446	
+0001c92c	0992c	flag2_slice	lighting.c	320	6	6	314	
+0001ca6c	09a6c	flag1_slice	lighting.c	320	6	6	314	
+0001cbac	09bac	custom_slice	lighting.c	280	176	224	56	lighting.o/.text.clear_keys
+0001ccc4	09cc4	group_slice	lighting.c	1124	376	376	748	
+0001d128	0a128	persist_lighting	key_devices.c	26	4	22	4	key_devices.o/.text.apply_scan_lookup
+0001d142	0a142	additional_lights	key_hooks.c	4	4	4	0	
+0001d146	0a146	rain_slice	lighting.c	1834	478	478	1356	
+0001d870	0a870	side_flush	key_devices.c	14	10	10	4	
+0001d87e	0a87e	paint	lighting.c	58	42	42	16	
+0001d8b8	0a8b8	fill_lights	lighting.c	164	56	56	108	
+0001d95c	0a95c	after_change	lighting.c	766	296	296	470	
+0001dc5a	0ac5a	allow_frame_commit	key_hooks.c	4	4	4	0	
+0001dc5e	0ac5e	finish_frame	key_hooks.c	4	2	2	2	
+0001dc62	0ac62	allow_page_commit	key_hooks.c	4	4	4	0	
+0001dc66	0ac66	light_tick	lighting.c	8262	2092	2092	6170	
+0001fcac	0ccac	initialize_lighting	lighting.c	138	34	114	24	lighting.o/.text.apply_hsv
+0001fd36	0cd36	toggle_lamp	key_devices.c	38	4	4	34	
+0001fd5c	0cd5c	side_enable	key_devices.c	44	6	6	38	
+0001fd88	0cd88	cfg_side_off	key_devices.c	40	6	6	34	
+0001fdb0	0cdb0	select_effect	lighting.c	62	2	48	14	lighting.o/.text.amplitude.part.0
+0001fdee	0cdee	next_effect	lighting.c	70	18	18	52	
+0001fe34	0ce34	previous_effect	lighting.c	76	20	76	0	lighting.o/.text.random_byte
+0001fe80	0ce80	select_hsv	lighting.c	66	2	64	2	lighting.o/.text.distance
+0001fec2	0cec2	cfg_hue	key_devices.c	6	4	4	2	
+0001fec8	0cec8	cfg_saturation	key_devices.c	6	4	4	2	
+0001fece	0cece	cfg_get_value	key_devices.c	6	4	4	2	
+0001fed4	0ced4	hue_up	lighting.c	76	24	24	52	
+0001ff20	0cf20	hue_down	lighting.c	76	24	24	52	
+0001ff6c	0cf6c	saturation_up	lighting.c	102	32	102	0	lighting.o/.text.polar_angle.part.0
+0001ffd2	0cfd2	saturation_down	lighting.c	84	34	64	20	lighting.o/.text.paint_grb
+00020026	0d026	brightness_up	lighting.c	100	22	84	16	lighting.o/.text.apply_effect
+0002008a	0d08a	brightness_down	lighting.c	82	40	82	0	lighting.o/.text.reset_hits,lighting.o/.srodata
+000200dc	0d0dc	side_set_intensity	board_settings.c	22	18	18	4	
+000200f2	0d0f2	cfg_get_speed	board_settings.c	6	6	6	0	
+000200f8	0d0f8	raise_intensity	board_settings.c	40	20	20	20	
+00020120	0d120	lower_intensity	board_settings.c	38	20	20	18	
+00020146	0d146	cfg_effect_read	board_settings.c	14	10	10	4	
+00020154	0d154	load_rgb	lighting.c	68	64	64	4	
+00020198	0d198	read_rgb	lighting.c	66	62	62	4	
+000201da	0d1da	update_rgb	lighting.c	66	56	56	10	
+0002021c	0d21c	unpack_hsv_color	options.c	68	42	42	26	
+00020260	0d260	io_select_transport	report_dispatch.c	6	6	6	0	
+00020266	0d266	power_selected_transport	report_dispatch.c	8	6	6	2	
+0002026e	0d26e	current_leds	report_dispatch.c	18	14	14	4	
+00020280	0d280	side_host_leds	report_dispatch.c	26	12	12	14	
+0002029a	0d29a	submit_primary	report_dispatch.c	16	12	12	4	
+000202aa	0d2aa	submit_bitmap	report_dispatch.c	22	22	22	0	
+000202c0	0d2c0	submit_pointer	report_dispatch.c	16	12	12	4	
+000202d0	0d2d0	submit_system	report_dispatch.c	56	16	16	40	
+00020308	0d308	submit_consumer	report_dispatch.c	56	16	16	40	
+00020340	0d340	occupied_bytes	keys.c	74	58	58	16	
+0002038a	0d38a	key_held	keys.c	134	90	122	12	keys.o/.text.bitmap_enabled
+00020410	0d410	six_insert	keys.c	222	46	46	176	
+000204ee	0d4ee	six_remove	report_dispatch.c	76	26	26	50	
+0002053a	0d53a	include_key	keys.c	544	64	64	480	
+0002075a	0d75a	exclude_key	keys.c	254	68	238	16	keys.o/.text.effective_modifiers,key_controls.o/.text.apply_clear_layer_flags
+00020858	0d858	hid_clear_keys	report_dispatch.c	64	42	42	22	
+00020898	0d898	pointer_changed	report_dispatch.c	88	88	88	0	
+000208f0	0d8f0	event_default	callbacks.c	2	2	2	0	
+000208f2	0d8f2	event_hook	report_dispatch.c	4	2	2	2	
+000208f6	0d8f6	signal_event	init_hooks.c	12	8	8	4	
+00020902	0d902	measure_adc_offset	board_io.c	148	148	148	0	
+00020996	0d996	adc_configure	pin_drivers.c	36	36	36	0	
+000209ba	0d9ba	radio_adc_defaults	pin_drivers.c	40	4	4	36	
+000209e2	0d9e2	power_adc_sample	pin_drivers.c	32	2	2	30	
+00020a02	0da02	protected_set_mode	pin_drivers.c	46	4	44	2	pin_drivers.o/.text.apply_power_adc_sample
+00020a30	0da30	rf_raw_tick	pin_drivers.c	24	18	18	6	
+00020a48	0da48	power_gpio_a	pin_drivers.c	200	14	172	28	bond.o/.text.apply_bond_mark_changed
+00020b10	0db10	power_gpio_b	pin_drivers.c	200	14	188	12	pin_drivers.o/.text.apply_update_switch,pin_drivers.o/.text.configure_gpio
+00020bd8	0dbd8	configure_irq_a	board_io.c	210	88	88	122	
+00020caa	0dcaa	configure_irq_b	board_io.c	218	100	214	4	board_io.o/.text.disable_wake_sources,bond.o/.text.load_address
+00020d84	0dd84	configure_wake_sources	board_io.c	146	118	118	28	
+00020e16	0de16	cfg_save_irq	pin_drivers.c	28	4	4	24	
+00020e32	0de32	cfg_restore_irq	pin_drivers.c	20	20	20	0	
+00020e46	0de46	counter64	pin_drivers.c	10	10	10	0	
+00020e50	0de50	adjust_break	libc.c	46	38	38	8	
+00020e7e	0de7e	write_mode	pin_drivers.c	14	14	14	0	
+00020e8c	0de8c	usb_start_controller	pin_drivers.c	126	122	122	4	
+00020f0a	0df0a	usb_arm_primary	pin_drivers.c	22	22	22	0	
+00020f20	0df20	usb_arm_bitmap	pin_drivers.c	22	22	22	0	
+00020f36	0df36	usb_arm_pointer_controls	pin_drivers.c	22	22	22	0	
+00020f4c	0df4c	usb_arm_config_channel	pin_drivers.c	22	22	22	0	
+00020f62	0df62	side_powered	board_services.c	6	6	6	0	
+00020f68	0df68	set_wake_pin	platform.c	62	50	50	12	
+00020fa6	0dfa6	device_name	board_services.c	28	26	26	2	
+00020fc2	0dfc2	app_main	board_services.c	68	64	64	4	
+00021006	0e006	battery_full_flag	board_services.c	6	6	6	0	
+0002100c	0e00c	adc_select_input	pin_drivers.c	38	34	34	4	
+00021032	0e032	gauge_can_limit	board_services.c	6	6	6	0	
+00021038	0e038	battery_measure_percent	power.c	280	218	218	62	
+00021150	0e150	battery_resample	board_services.c	28	4	4	24	
+0002116c	0e16c	battery_mark_charge	board_services.c	28	4	4	24	
+00021188	0e188	battery_poll	power.c	222	192	192	30	
+00021266	0e266	scale_side_color	side_effects.c	146	96	96	50	
+000212f8	0e2f8	cfg_set_pattern	board_settings.c	16	16	16	0	
+00021308	0e308	cfg_rgb_level	board_settings.c	28	26	26	2	
+00021324	0e324	cfg_set_level	board_settings.c	16	12	12	4	
+00021334	0e334	cfg_group_rgb	board_settings.c	60	54	54	6	
+00021370	0e370	cfg_primary_color	board_settings.c	58	50	50	8	
+000213aa	0e3aa	cfg_group_set	board_settings.c	70	70	70	0	
+000213f0	0e3f0	cfg_set_step	board_settings.c	16	16	16	0	
+00021400	0e400	cfg_set_option_led	board_settings.c	6	6	6	0	
+00021406	0e406	mid_step_level	board_settings.c	50	50	50	0	
+00021438	0e438	mid_step_speed	board_settings.c	42	38	38	4	
+00021462	0e462	mid_step_palette	indicators.c	126	120	120	6	
+000214e0	0e4e0	mid_step_mode	indicators.c	56	46	55	1	indicators.o/.srodata.off
+00021518	0e518	indicate_report_format	indicators.c	388	144	326	62	indicators.o/.text.make_status_report,indicators.o/.text.restore_side_defaults
+0002169c	0e69c	indicate_platform	indicators.c	318	168	306	12	indicators.o/.text.blink
+000217da	0e7da	indicate_option	indicators.c	472	238	416	56	indicators.o/.text.select_link_color
+000219b2	0e9b2	clear_idle_bars	indicators.c	742	188	358	384	indicators.o/.text.prepare_bar
+00021c98	0ec98	count_flashes	board_settings.c	40	30	30	10	
+00021cc0	0ecc0	indicate_link	indicators.c	352	202	351	1	indicators.o/.text.bar,indicators.o/.srodata.white
+00021e20	0ee20	battery_sweep	indicators.c	318	38	306	12	indicators.o/.text.sweep,indicators.o/.text.caps_on
+00021f5e	0ef5e	show_battery	indicators.c	356	266	266	90	
+000220c2	0f0c2	poll_gauge	indicators.c	1436	596	596	840	
+0002265e	0f65e	flash_three_times	indicators.c	92	86	86	6	
+000226ba	0f6ba	reset_side_lighting	indicators.c	88	68	68	20	
+00022712	0f712	high_test_rgb	board_settings.c	92	84	84	8	
+0002276e	0f76e	refresh_side_power	side_effects.c	98	80	80	18	
+000227d0	0f7d0	side_tick	side_effects.c	1978	1170	1860	118	side_effects.o/.text.draw_pair,side_effects.o/.text.palette,side_effects.o/.text.choose,side_effects.o/.text.decay_due,side_effects.o/.text.uniform
+00022f8a	0ff8a	enable_matrix_wakeup	power.c	158	4	4	154	
+00023028	10028	sample_mode_switch	pin_drivers.c	18	18	18	0	
+0002303a	1003a	update_switch	pin_drivers.c	66	4	58	8	pin_drivers.o/.text.apply_protected_set_mode
+0002307c	1007c	cfg_get_option	board_settings.c	6	6	6	0	
+00023082	10082	cfg_set_option	board_settings.c	12	12	12	0	
+0002308e	1008e	read_option	board_settings.c	6	6	6	0	
+00023094	10094	prepare_usb	pin_drivers.c	90	90	90	0	
+000230ee	100ee	io_monitor_sleep	io_keys.c	166	130	130	36	
+00023194	10194	io_quiesce	io_keys.c	106	64	64	42	
+000231fe	101fe	io_restart_port	io_keys.c	196	108	108	88	
+000232c2	102c2	io_check_idle	io_keys.c	398	242	384	14	io_keys.o/.text.show_connection
+00023450	10450	io_request_sleep	io_keys.c	170	12	108	62	io_keys.o/.text.update_reset_hold
+000234fa	104fa	io_request_restart	io_keys.c	202	12	166	36	io_keys.o/.text.release_reports
+000235c4	105c4	notify_connect	board_services.c	32	32	32	0	
+000235e4	105e4	notify_disconnect	board_services.c	28	28	28	0	
+00023600	10600	notify_ble_disconnect	board_services.c	32	32	32	0	
+00023620	10620	connection_hook	board_services.c	4	4	4	0	
+00023624	10624	ble_connected	board_services.c	60	60	60	0	
+00023660	10660	request_keyboard_sleep	board_services.c	32	30	30	2	
+00023680	10680	io_channel_key	io_keys.c	556	100	514	42	io_keys.o/.text.select_channel,io_keys.o/.text.disable_port,io_keys.o/.text.save_levels
+000238ac	108ac	profile_code	board_services.c	6	6	6	0	
+000238b2	108b2	enable_switch	pin_drivers.c	54	36	36	18	
+000238e8	108e8	pin_state	pin_drivers.c	14	14	14	0	
+000238f6	108f6	io_poll_holds	io_keys.c	176	120	176	0	io_keys.o/.text.lit,io_keys.o/.srodata
+000239a6	109a6	io_poll_link	io_keys.c	170	102	164	6	io_keys.o/.text.remember_channel
+00023a50	10a50	io_load_profiles	io_keys.c	388	240	385	3	io_keys.o/.text.attach_receiver,io_keys.o/.srodata.values.0
+00023bd4	10bd4	save_channel	board_services.c	40	40	40	0	
+00023bfc	10bfc	stop_channel	board_services.c	42	38	38	4	
+00023c26	10c26	close_transport	board_services.c	20	20	20	0	
+00023c3a	10c3a	wireless_mode	board_services.c	12	12	12	0	
+00023c46	10c46	io_save_profiles	io_keys.c	496	418	418	78	
+00023e36	10e36	cfg_record_size	board_settings.c	6	6	6	0	
+00023e3c	10e3c	cfg_record_write	board_settings.c	30	30	30	0	
+00023e5a	10e5a	cfg_record_read	board_settings.c	30	30	30	0	
+00023e78	10e78	read_switch	pin_drivers.c	42	42	42	0	
+00023ea2	10ea2	io_poll_switch	io_keys.c	1234	546	1208	26	io_keys.o/.text.update_timeouts,io_keys.o/.text.restore_profile_banks,io_keys.o/.text.suspend_pins,io_keys.o/.text.set_drive
+00024374	11374	io_save_brightness	io_keys.c	78	48	48	30	
+000243c2	113c2	vendor_key	vendor.c	8074	388	4707	3367	vendor_mid.o/.text.vendor_mid,vendor_low.o/.text.vendor_low,vendor_high.o/.text.vendor_high,vendor_high.o/.text.send_chord,vendor_mid.o/.text.turn_on_lights,priority.o/.text.read_range,vendor_high.o/.rodata.platform_chords,vendor_low.o/.text.low_set_white,priority.o/.text.load_slot,vendor_low.o/.text.low_clear_level_latches,vendor_high.o/.rodata.fixed_chords,platform.o/.text.notify_started,vendor_mid.o/.srodata.steps.0
+0002634c	1334c	power_accumulate_intervals	power.c	214	196	196	18	
+00026422	13422	power_poll_supply	power.c	172	170	170	2	
+000264ce	134ce	initialize_board_io	keyboard_task.c	340	242	335	5	keyboard_task.o/.srodata.values.0
+00026622	13622	poll_services	board_services.c	40	36	36	4	
+0002664a	1364a	write_reset_mode	platform.c	142	142	142	0	
+000266d8	136d8	select_transport	keyboard_task.c	74	44	44	30	
+00026722	13722	restart_to_loader	board_services.c	28	12	12	16	
+0002673e	1373e	restart_device	board_services.c	26	24	24	2	
+00026758	13758	set_mode_byte	board_settings.c	78	78	78	0	
+000267a6	137a6	consume_mode_marker	platform.c	86	76	76	10	
+000267fc	137fc	cfg_record_mode	board_settings.c	94	30	82	12	key_devices.o/.text.set_side_power
+0002685a	1385a	prepare_profile	board_services.c	2	2	2	0	
+0002685c	1385c	erase_settings	board_settings.c	44	38	38	6	
+00026888	13888	radio_callback	board_settings.c	6	6	6	0	
+0002688e	1388e	read_nv	profile_defaults.c	138	128	128	10	
+00026918	13918	write_nv	profile_defaults.c	286	280	280	6	
+00026a36	13a36	profile_table	board_services.c	4	4	4	0	
+00026a3a	13a3a	prepare_reset	platform.c	114	78	78	36	
+00026aac	13aac	initialize_transport	platform.c	150	138	138	12	
+00026b42	13b42	set_boot_mode	pin_drivers.c	12	12	12	0	
+00026b4e	13b4e	led_select_hook	board_services.c	2	2	2	0	
+00026b50	13b50	init_led_bus	led_bus.c	172	152	152	20	
+00026bfc	13bfc	begin_led_transfer	led_bus.c	402	370	370	32	
+00026d8e	13d8e	send_led_bytes	led_bus.c	350	244	244	106	
+00026eec	13eec	finish_led_transfer	board_services.c	32	32	32	0	
+00026f0c	13f0c	prepare_input_clock	board_services.c	8	8	8	0	
+00026f14	13f14	keyboard_task	keyboard_task.c	450	326	326	124	
+000270d6	140d6	radio_start_task	board_services.c	52	48	48	4	
+0002710a	1410a	enter_standby	keyboard_task.c	54	24	24	30	
+00027140	14140	cfg_request	keyboard_task.c	100	60	60	40	
+000271a4	141a4	notify_enabled	board_services.c	28	28	28	0	
+000271c0	141c0	mode_flag	board_services.c	6	6	6	0	
+000271c6	141c6	clear_mode_flag	board_services.c	6	6	6	0	
+000271cc	141cc	reschedule_mode_events	rtc.c	82	78	78	4	
+0002721e	1421e	schedule_event_64	board_services.c	28	28	28	0	
+0002723a	1423a	finish_macro	board_services.c	14	14	14	0	
+00027248	14248	radio_stripped_control	report_dispatch.c	10	10	10	0	
+00027252	14252	radio_stripped_bitmap	report_dispatch.c	12	12	12	0	
+0002725e	1425e	radio_stripped_pointer	pointer.c	48	46	46	2	
+0002728e	1428e	radio_stripped_primary	report_dispatch.c	18	18	18	0	
+000272a0	142a0	restore_ble	keyboard_task.c	86	78	78	8	
+000272f6	142f6	stop_ble	board_services.c	8	8	8	0	
+000272fe	142fe	finish_page	board_services.c	4	4	4	0	
+00027302	14302	validate_input	board_services.c	44	34	34	10	
+0002732e	1432e	device_key	vendor.c	122	110	110	12	
+000273a8	143a8	after_key	board_services.c	16	16	16	0	
+000273b8	143b8	cfg_load_pixels	config.c	722	408	408	314	
+0002768a	1468a	cfg_store_pixels	config.c	626	270	270	356	
+000278fc	148fc	cfg_sync_pixels	config.c	202	142	142	60	
+000279c6	149c6	cfg_flush_pixels	config.c	126	66	120	6	config.o/.text.transfer_marker
+00027a44	14a44	reset_custom_lighting	config.c	138	112	137	1	config.o/.srodata.intensity.0
+00027ace	14ace	load_config_marker	config.c	66	42	42	24	
+00027b10	14b10	high_logging	board_settings.c	6	6	6	0	
+00027b16	14b16	high_toggle_logging	board_settings.c	32	30	30	2	
+00027b36	14b36	snapshot_lighting	config.c	312	182	302	10	config.o/.text.pixel_crc
+00027c6e	14c6e	load_lighting_profile	config.c	270	250	250	20	
+00027d7c	14d7c	cfg_other_lighting	config.c	322	254	254	68	
+00027ebe	14ebe	set_lighting_level	config.c	214	120	204	10	config.o/.text.persist_cfg_lighting
+00027f94	14f94	cfg_store_lighting	config.c	544	446	540	4	config.o/.text.ready_to_flush,profile_hooks.o/.text.apply_hid_install_report_hook
+000281b4	151b4	cfg_set_lighting	config.c	944	464	464	480	
+00028564	15564	notify_lighting	config.c	386	84	210	176	config.o/.text.save_light_field,config.o/.text.profile_heading.isra.0
+000286e6	156e6	before_change	config.c	92	88	88	4	
+00028742	15742	report_keyboard_state	board_settings.c	56	56	56	0	
+0002877a	1577a	report_ack	board_settings.c	42	42	42	0	
+000287a4	157a4	mid_send_status	indicators.c	74	26	64	10	indicators.o/.text.both_bars
+000287ee	157ee	set_custom_pixels	config.c	484	302	468	16	config.o/.text.refresh_report,config.o/.text.profile_group
+000289d2	159d2	accept_configuration_packet	config.c	2698	1874	1874	824	
+0002945c	1645c	usb_no_action	usb_output.c	2	2	2	0	
+0002945e	1645e	usb_open	usb_output.c	2	2	2	0	
+00029460	16460	usb_register	usb_output.c	16	16	16	0	
+00029470	16470	usb_prepare_pins	usb_output.c	120	80	110	10	usb_output.o/.text.apply_usb_is_suspended,usb_output.o/.text.apply_usb_led_update,usb_output.o/.text.apply_usb_led_read
+000294e8	164e8	send_control	usb_output.c	4	4	4	0	
+000294ec	164ec	send_mouse	usb_output.c	38	38	38	0	
+00029512	16512	send_nkro	usb_output.c	6	6	6	0	
+00029518	16518	send_primary	usb_output.c	4	4	4	0	
+0002951c	1651c	high_print	usb_trace.c	260	202	256	4	usb_trace.o/.text.set_resume_signal,usb_trace.o/.text.mask_usb_interrupt
+00029620	16620	usb_reboot	usb_output.c	38	36	36	2	
+00029646	16646	io_ble_select	usb_output.c	54	46	46	8	
+0002967c	1667c	alternate_slot	usb_output.c	18	18	18	0	
+0002968e	1668e	disable_usb_port	usb_trace.c	78	66	66	12	
+000296dc	166dc	usb_initialize	usb_output.c	224	72	72	152	
+000297bc	167bc	low_wake_usb	usb_trace.c	100	76	76	24	
+00029820	16820	usb_ep1	usb_output.c	282	16	218	64	usb_output.o/.text.restore_names
+0002993a	1693a	usb_ep2	usb_output.c	282	16	174	108	usb_output.o/.text.available
+00029a54	16a54	usb_ep3	usb_output.c	282	16	16	266	
+00029b6e	16b6e	usb_ep4	usb_output.c	200	70	180	20	usb_output.o/.text.send_hid
+00029c36	16c36	try_ep4	usb_output.c	134	110	110	24	
+00029cbc	16cbc	usb_control_irq	usb_control.c	2410	1484	1636	774	usb_control.o/.text.feature
+0002a626	17626	usb_is_suspended	usb_output.c	6	4	4	2	
+0002a62c	1762c	usb_led_update	usb_output.c	6	4	4	2	
+0002a632	17632	usb_led_read	usb_output.c	6	4	4	2	
+0002a638	17638	release_on_mode_change	transport_hooks.c	82	4	74	8	transport_hooks.o/.text.apply_elapsed_ms
+0002a68a	1768a	install_transport	transport_hooks.c	32	4	24	8	transport_hooks.o/.text.apply_invalidate_slots
+0002a6aa	176aa	transport_if_ready	transport_hooks.c	22	22	22	0	
+0002a6c0	176c0	transport_action	transport_hooks.c	20	16	16	4	
+0002a6d4	176d4	transport_start	transport_hooks.c	20	16	16	4	
+0002a6e8	176e8	transport_detach	transport_hooks.c	54	42	42	12	
+0002a71e	1771e	transport_restore	transport_hooks.c	40	30	30	10	
+0002a746	17746	radio_tagged_control	transport_hooks.c	10	10	10	0	
+0002a750	17750	radio_tagged_bitmap	transport_hooks.c	10	10	10	0	
+0002a75a	1775a	radio_tagged_primary	transport_hooks.c	10	10	10	0	
+0002a764	17764	radio_tagged_pointer	transport_hooks.c	42	4	38	4	transport_hooks.o/.text.apply_rf_read_power
+0002a78e	1778e	restart_radio_services	startup_modes.c	98	90	90	8	
+0002a7f0	177f0	radio_shutdown	transport_hooks.c	8	2	2	6	
+0002a7f8	177f8	startup_radio_idle	transport_hooks.c	2	2	2	0	
+0002a7fa	177fa	radio_read_words	transport_hooks.c	28	28	28	0	
+0002a816	17816	radio_write_words	startup_modes.c	64	60	60	4	
+0002a856	17856	radio_sample_adc	startup_modes.c	114	10	108	6	startup_modes.o/.text.sample_adc
+0002a8c8	178c8	rtc_events	rtc.c	102	88	88	14	
+0002a92e	1792e	reset_radio_channels	startup_modes.c	386	118	382	4	task_timers.o/.text.new_timer,startup_modes.o/.text.empty_address,startup_modes.o/.text.persist_channel
+0002aab0	17ab0	selected_slot	transport_hooks.c	6	4	4	2	
+0002aab6	17ab6	remember_radio_slot	startup_modes.c	56	6	6	50	
+0002aaee	17aee	current_link	transport_hooks.c	24	4	16	8	transport_hooks.o/.text.apply_radio_shutdown
+0002ab06	17b06	set_channel_linked	startup_modes.c	148	112	148	0	startup_modes.o/.text.valid_pool,startup_modes.o/.srodata
+0002ab9a	17b9a	configure_services	startup_modes.c	1370	906	906	464	
+0002b0f4	180f4	rtc_start	rtc.c	54	50	50	4	
+0002b12a	1812a	rtc_arm	rtc.c	36	36	36	0	
+0002b14e	1814e	rtc_init_clock	rtc.c	46	6	6	40	
+0002b17c	1817c	rtc_sleep_until	rtc.c	194	178	178	16	
+0002b23e	1823e	rtc_enable_irq	rtc.c	82	8	54	28	rtc.o/.text.apply_rtc_init_clock
+0002b290	18290	format_put	transport_hooks.c	12	12	12	0	
+0002b29c	1829c	format_ignore	transport_hooks.c	2	2	2	0	
+0002b29e	1829e	emit_reversed	format.c	184	152	179	5	format.o/.rodata.format_fixed.str1.4
+0002b356	18356	finish_integer	format.c	552	290	538	14	format.o/.srodata.cst8,format.o/.rodata.powers.0
+0002b57e	1857e	format_console	transport_hooks.c	12	12	12	0	
+0002b58a	1858a	format_exponential	format.c	1036	1026	1026	10	
+0002b996	18996	format_fixed	format.c	1212	848	1146	66	format.o/.text.pad_spaces,smp_task.o/.text.decode_packet
+0002be52	18e52	format_text	format.c	2522	1290	1290	1232	
+0002c82c	1982c	console_printf	format.c	50	48	48	2	
+0002c85e	1985e	string_printf	format.c	48	44	44	4	
+0002c88e	1988e	format_trace	transport_hooks.c	20	20	20	0	
+0002c8a2	198a2	rf_defaults	rf_queue.c	42	42	42	0	
+0002c8cc	198cc	wireless_store_slot	ble_start.c	62	60	60	2	
+0002c90a	1990a	read_be_word	rf_queue.c	30	30	30	0	
+0002c928	19928	wireless_start_receiver	ble_start.c	60	46	46	14	
+0002c964	19964	radio_save	transport_hooks.c	4	4	4	0	
+0002c968	19968	radio_save_one	transport_hooks.c	4	4	4	0	
+0002c96c	1996c	radio_copy_tagged	transport_hooks.c	42	42	42	0	
+0002c996	19996	start_transport_stack	transport_hooks.c	4	4	4	0	
+0002c99a	1999a	run_if_registered	transport_hooks.c	16	10	10	6	
+0002c9aa	199aa	elapsed_ms	transport_hooks.c	70	4	58	12	smp_blocks.o/.text.double_block
+0002c9f0	199f0	wireless_defaults	ble_start.c	52	2	2	50	
+0002ca24	19a24	transport_mode_flag	transport_hooks.c	4	4	4	0	
+0002ca28	19a28	radio_mode	transport_hooks.c	12	12	12	0	
+0002ca34	19a34	wireless_snapshot	ble_start.c	60	20	20	40	
+0002ca70	19a70	rf_tagged_enqueue	transport_hooks.c	4	2	2	2	
+0002ca74	19a74	wireless_status	ble_start.c	134	58	58	76	
+0002cafa	19afa	cfg_link_set	transport_hooks.c	4	4	4	0	
+0002cafe	19afe	cfg_link_status	transport_hooks.c	16	16	16	0	
+0002cb0e	19b0e	receiver_random_channel	transport_hooks.c	24	24	24	0	
+0002cb26	19b26	receiver_start_burst	transport_hooks.c	24	24	24	0	
+0002cb3e	19b3e	receiver_start_auto	transport_hooks.c	24	24	24	0	
+0002cb56	19b56	start_services	platform.c	72	54	54	18	
+0002cb9e	19b9e	link_configure	profile_hooks.c	4	4	4	0	
+0002cba2	19ba2	radio_parameters	transport_hooks.c	20	20	20	0	
+0002cbb6	19bb6	wireless_resume	ble_start.c	68	48	48	20	
+0002cbfa	19bfa	wireless_open	ble_start.c	224	204	204	20	
+0002ccda	19cda	wireless_boot	ble_start.c	80	22	22	58	
+0002cd2a	19d2a	wireless_pair_receiver	ble_start.c	184	94	182	2	ble_start.o/.text.configure_defaults.constprop.0
+0002cde2	19de2	wireless_select_ble	ble_start.c	232	114	114	118	
+0002ceca	19eca	high_profile_hook	profile_hooks.c	2	2	2	0	
+0002cecc	19ecc	high_event_hook	profile_hooks.c	2	2	2	0	
+0002cece	19ece	radio_save_indirect	transport_hooks.c	4	2	2	2	
+0002ced2	19ed2	stripped_enqueue	profile_hooks.c	4	4	4	0	
+0002ced6	19ed6	battery_report	profile_hooks.c	4	4	4	0	
+0002ceda	19eda	wireless_stop	ble_start.c	62	54	54	8	
+0002cf18	19f18	wireless_queue_reset	ble_start.c	86	78	78	8	
+0002cf6e	19f6e	hid_queue_front	rf_queue.c	26	26	26	0	
+0002cf88	19f88	hid_queue_count	rf_queue.c	20	20	20	0	
+0002cf9c	19f9c	wireless_enqueue	ble_start.c	174	154	154	20	
+0002d04a	1a04a	hid_queue_pop	rf_queue.c	22	22	22	0	
+0002d060	1a060	battery_write	battery_service.c	106	86	86	20	
+0002d0ca	1a0ca	battery_read	gatt.c	94	20	92	2	link_control.o/.text.ll_read_features
+0002d128	1a128	notify_battery_peer	battery_service.c	120	114	114	6	
+0002d1a0	1a1a0	hid_register_battery	profile_hooks.c	48	48	48	0	
+0002d1d0	1a1d0	hid_battery_hook	profile_hooks.c	6	4	4	2	
+0002d1d6	1a1d6	set_battery_threshold	battery_service.c	64	52	52	12	
+0002d216	1a216	battery_property	battery_service.c	112	94	94	18	
+0002d286	1a286	update_battery_level	battery_service.c	42	30	30	12	
+0002d2b0	1a2b0	battery_link_event	battery_service.c	74	66	66	8	
+0002d2fa	1a2fa	device_info_read	gatt.c	494	116	466	28	gatt.o/.text.battery_value,battery_service.o/.text.for_each_peer,power.o/.text.apply_enable_matrix_wakeup
+0002d4e8	1a4e8	hid_device_info	profile_hooks.c	24	24	24	0	
+0002d500	1a500	hid_forward_event	hid_task.c	16	12	12	4	
+0002d510	1a510	hid_ignore_battery	profile_hooks.c	2	2	2	0	
+0002d512	1a512	radio_rssi_notice	profile_hooks.c	12	12	12	0	
+0002d51e	1a51e	hid_service_ready	hid_task.c	78	64	64	14	
+0002d56c	1a56c	connection_parameters	init_hooks.c	56	56	56	0	
+0002d5a4	1a5a4	hid_pairing_state	hid_task.c	64	6	6	58	
+0002d5e4	1a5e4	hid_passcode_request	hid_task.c	58	52	52	6	
+0002d61e	1a61e	hid_ignore_scan	profile_hooks.c	2	2	2	0	
+0002d620	1a620	hid_queue_step	hid_task.c	274	188	188	86	
+0002d732	1a732	hid_task_events	hid_task.c	270	240	240	30	
+0002d840	1a840	hid_role_change	hid_task.c	358	246	350	8	key_devices.o/.text.apply_initialize_debounce
+0002d9a6	1a9a6	reset_progress	profile_hooks.c	12	4	4	8	
+0002d9b2	1a9b2	hid_set_callbacks	hid_task.c	34	30	30	4	
+0002d9d4	1a9d4	hid_task_init	hid_task.c	152	4	80	72	hid_task.o/.text.apply_hid_pairing_state.isra.0
+0002da6c	1aa6c	radio_control_result	profile_hooks.c	22	20	20	2	
+0002da82	1aa82	get_progress	profile_hooks.c	6	4	4	2	
+0002da88	1aa88	hid_enqueue_input	hid_task.c	186	142	142	44	
+0002db42	1ab42	store_pair	profile_hooks.c	10	4	4	6	
+0002db4c	1ab4c	store_tagged	profile_hooks.c	10	4	4	6	
+0002db56	1ab56	hid_submit	hid_task.c	330	286	286	44	
+0002dca0	1aca0	hid_stop_peripheral	hid_task.c	186	132	132	54	
+0002dd5a	1ad5a	hid_read	gatt.c	322	298	306	16	gatt.o/.srodata.lengths.0
+0002de9c	1ae9c	hid_write	hid_profile.c	428	320	396	32	hid_profile.o/.text.set_scan_interval
+0002e048	1b048	parameter_415	profile_hooks.c	30	30	30	0	
+0002e066	1b066	set_peripheral_intervals	ble_peripheral.c	152	140	140	12	
+0002e0fe	1b0fe	publish_scan_response	ble_peripheral.c	152	40	40	112	
+0002e196	1b196	schedule_on_success	profile_hooks.c	20	4	14	6	profile_hooks.o/.text.apply_hid_battery_hook
+0002e1aa	1b1aa	hid_profile_access	hid_profile.c	116	28	28	88	
+0002e21e	1b21e	peripheral_role_changed	ble_peripheral.c	1162	812	1122	40	ble_peripheral.o/.text.schedule_update,ble_peripheral.o/.text.cancel_event
+0002e6a8	1b6a8	set_os_mode	ble_peripheral.c	176	52	52	124	
+0002e758	1b758	begin_advertising	ble_peripheral.c	434	246	418	16	profile_io.o/.text.clear_halves
+0002e90a	1b90a	hid_route_input	hid_task.c	124	104	104	20	
+0002e986	1b986	hid_register_hooks	profile_hooks.c	14	14	14	0	
+0002e994	1b994	hid_install_service_hook	profile_hooks.c	10	10	10	0	
+0002e99e	1b99e	hid_reset_service	ble_peripheral.c	120	116	116	4	
+0002ea16	1ba16	parameters_default	callbacks.c	2	2	2	0	
+0002ea18	1ba18	apply_connection_update	ble_peripheral.c	270	178	256	14	ble_peripheral.o/.text.cancel_update
+0002eb26	1bb26	peripheral_events	ble_peripheral.c	210	188	188	22	
+0002ebf8	1bbf8	stop_ble_services	ble_peripheral.c	102	52	98	4	ble_peripheral.o/.srodata
+0002ec5e	1bc5e	register_hid_profile	hid_profile.c	476	298	470	6	hid_profile.o/.text.map_report
+0002ee3a	1be3a	hid_store_output	hid_profile.c	128	102	102	26	
+0002eeba	1beba	hid_load_output	hid_profile.c	114	102	102	12	
+0002ef2c	1bf2c	read_radio_a	profile_hooks.c	8	4	4	4	
+0002ef34	1bf34	hid_install_report_hook	profile_hooks.c	6	4	4	2	
+0002ef3a	1bf3a	hid_default_status	profile_hooks.c	4	4	4	0	
+0002ef3e	1bf3e	scan_parameter_write	hid_profile.c	106	62	62	44	
+0002efa8	1bfa8	hid_register_scan	profile_hooks.c	48	48	48	0	
+0002efd8	1bfd8	hid_scan_hook	profile_hooks.c	6	4	4	2	
+0002efde	1bfde	hid_refresh_scan	hid_profile.c	98	92	92	6	
+0002f040	1c040	hid_scan_link	rf_link.c	74	66	66	8	
+0002f08a	1c08a	cfg_forward	rf_link.c	242	170	238	4	hci_commands.o/.text.apply_hci_validate_counts
+0002f17c	1c17c	rf_reset_samples	rf_link.c	92	86	86	6	
+0002f1d8	1c1d8	rf_note_send	rf_queue.c	16	16	16	0	
+0002f1e8	1c1e8	rf_count_sample	rf_queue.c	26	26	26	0	
+0002f202	1c202	rf_note_ack	rf_link.c	46	46	46	0	
+0002f230	1c230	rf_note_retry	rf_queue.c	16	16	16	0	
+0002f240	1c240	rf_error_rate	rf_control.c	8	8	8	0	
+0002f248	1c248	rf_probe_channel	rf_link.c	156	124	124	32	
+0002f2e4	1c2e4	rf_next_channel	rf_link.c	294	44	44	250	
+0002f40a	1c40a	rf_should_hop	rf_link.c	386	342	342	44	
+0002f58c	1c58c	prepare_pins	profile_hooks.c	2	2	2	0	
+0002f58e	1c58e	pre_scan_hook	profile_hooks.c	2	2	2	0	
+0002f590	1c590	input_allowed	profile_hooks.c	4	4	4	0	
+0002f594	1c594	notify_device_action	profile_hooks.c	4	4	4	0	
+0002f598	1c598	input_seen	profile_hooks.c	4	4	4	0	
+0002f59c	1c59c	rf_log_transmit	rf_link.c	162	140	140	22	
+0002f63e	1c63e	rf_handle_event	rf_link.c	1272	1042	1270	2	rf_link.o/.text.can_start_burst,rf_link.o/.text.valid_power
+0002fb36	1cb36	rf_log_link	rf_link.c	246	208	243	3	rf_link.o/.rodata.allowed.0
+0002fc2c	1cc2c	invalidate_slots	transport_hooks.c	12	4	4	8	
+0002fc38	1cc38	rf_set_power	rf_link.c	50	46	46	4	
+0002fc6a	1cc6a	rf_read_power	transport_hooks.c	26	4	14	12	transport_hooks.o/.text.apply_selected_slot
+0002fc84	1cc84	read_wireless_status	rf_link.c	500	230	230	270	
+0002fe78	1ce78	rf_request_channel	rf_link.c	240	148	224	16	key_devices.o/.text.apply_update_host_leds
+0002ff68	1cf68	rf_random_channel	rf_link.c	354	164	164	190	
+000300ca	1d0ca	rf_start_burst	rf_link.c	162	94	94	68	
+0003016c	1d16c	rf_start_auto	rf_link.c	264	182	182	82	
+00030274	1d274	rf_queue_report	rf_link.c	428	234	234	194	
+00030420	1d420	rf_process_link	rf_control.c	3920	2666	2934	986	rf_control.o/.text.print_mac,rf_control.o/.text.resume_polling,rf_control.o/.text.mark_reconnect,rf_control.o/.text.cancel,rf_control.o/.text.clear_tx,rf_control.o/.text.schedule,rf_control.o/.text.stop_timer,rf_control.o/.text.current_rate
+00031370	1e370	rf_process_task	rf_control.c	1466	1164	1466	0	rf_control.o/.text.report_disconnect,rf_control.o/.text.configure,rf_control.o/.text.reset_tx_statistics,rf_control.o/.text.schedule_send
+0003192a	1e92a	radio_request_save	link_services.c	18	4	4	14	
+0003193c	1e93c	radio_set_callbacks	link_services.c	18	4	4	14	
+0003194e	1e94e	receiver_start_default	rf_control.c	720	554	716	4	rf_control.o/.text.begin_search,rf_control.o/.text.signal_peer
+00031c1e	1ec1e	receiver_shutdown_default	rf_control.c	282	234	282	0	rf_control.o/.text.drain_queue
+00031d38	1ed38	mark_and_start	link_services.c	10	4	4	6	
+00031d42	1ed42	queue_append	messages.c	30	18	24	6	messages.o/.text.reset_inbox
+00031d60	1ed60	release_task_message	messages.c	44	44	44	0	
+00031d8c	1ed8c	message_alloc	messages.c	70	64	64	6	
+00031dd2	1edd2	take_task_message	messages.c	104	96	96	8	
+00031e3a	1ee3a	message_send	messages.c	98	92	92	6	
+00031e9c	1ee9c	ble_reset_pending	messages.c	6	2	2	4	
+00031ea2	1eea2	find_timer	task_timers.c	32	2	2	30	
+00031ec2	1eec2	ble_primary_task	task_timers.c	130	116	126	4	profile_hooks.o/.text.apply_get_progress
+00031f44	1ef44	ble_auxiliary_task	task_timers.c	128	114	114	14	
+00031fc4	1efc4	next_random_word	task_clock.c	78	68	68	10	
+00032012	1f012	schedule_absolute	task_timers.c	218	144	202	16	task_timers.o/.text.units_to_ticks
+000320ec	1f0ec	elapsed_units	task_clock.c	46	38	38	8	
+0003211a	1f11a	post_task_bits	messages.c	42	38	38	4	
+00032144	1f144	cancel_task_timer	messages.c	46	42	42	4	
+00032172	1f172	change_delay	task_timers.c	190	132	132	58	
+00032230	1f230	change_deadline	task_timers.c	94	78	78	16	
+0003228e	1f28e	post_delayed_bits	task_timers.c	296	158	260	36	task_timers.o/.text.retire_event
+000323b6	1f3b6	schedule_once	task_timers.c	152	138	138	14	
+0003244e	1f44e	post_periodic_bits	task_timers.c	88	48	48	40	
+000324a6	1f4a6	clear_task_bits	task_timers.c	74	2	38	36	task_timers.o/.text.timer_for_event
+000324f0	1f4f0	cancel_work	task_timers.c	88	82	82	6	
+00032548	1f548	timer_units_left	task_timers.c	94	84	84	10	
+000325a6	1f5a6	run_idle_sleep	task_clock.c	196	178	178	18	
+0003266a	1f66a	install_tick_source	task_clock.c	26	14	14	12	
+00032684	1f684	set_scheduler_hook	task_clock.c	22	22	22	0	
+0003269a	1f69a	initialize_radio_tasks	radio_stack.c	270	236	236	34	
+000327a8	1f7a8	register_event_task	rtc.c	56	54	54	2	
+000327e0	1f7e0	radio_initialize	radio_stack.c	378	336	336	42	
+0003295a	1f95a	clock_delta	task_clock.c	126	120	120	6	
+000329d8	1f9d8	clock_drift_divisor	task_clock.c	64	50	50	14	
+00032a18	1fa18	sleep_accuracy_class	task_clock.c	70	34	58	12	task_clock.o/.text.prime_elapsed_clock.isra.0
+00032a5e	1fa5e	random_range8	task_clock.c	36	36	36	0	
+00032a82	1fa82	random_range16	task_clock.c	36	36	36	0	
+00032aa6	1faa6	random_range32	task_clock.c	32	32	32	0	
+00032ac6	1fac6	radio_maintenance	task_clock.c	98	92	92	6	
+00032b28	1fb28	select_task_clock	task_clock.c	334	270	270	64	
+00032c76	1fc76	ble_setup_pages	radio_nv.c	192	186	186	6	
+00032d36	1fd36	read_stack_item	stack_items.c	658	366	652	6	ll_parameters.o/.text.read_parameters
+00032fc8	1ffc8	commit_stack_page	stack_items.c	90	88	88	2	
+00033022	20022	write_stack_item	stack_items.c	718	358	460	258	stack_items.o/.text.fixed_item
+000332f0	202f0	bond_close_store	link_services.c	4	4	4	0	
+000332f4	202f4	disconnect_next_peer	link_services.c	34	34	34	0	
+00033316	20316	reset_gap_parameters	gap_settings.c	236	60	202	34	gap_settings.o/.rodata.defaults.0
+00033402	20402	post_terminated	gap_settings.c	88	88	88	0	
+0003345a	2045a	register_observer	gap_links.c	6	2	2	4	
+00033460	20460	register_initiator	gap_links.c	6	4	4	2	
+00033466	20466	register_broadcaster	gap_links.c	6	4	4	2	
+0003346c	2046c	register_peripheral	gap_links.c	6	4	4	2	
+00033472	20472	gap_random_bytes	gap_settings.c	86	66	66	20	
+000334c8	204c8	submit_pending_parameters	gap_settings.c	54	20	20	34	
+000334fe	204fe	low_interval	link_services.c	22	18	18	4	
+00033514	20514	find_ad_field	gap_settings.c	148	120	120	28	
+000335a8	205a8	gap_attach_identity	gap_settings.c	174	36	166	8	gap_settings.o/.text.initialize_block,gap_settings.o/.text.send_parameters
+00033656	20656	gap_start	gap_settings.c	80	80	80	0	
+000336a6	206a6	set_random_address_type	gap_settings.c	72	66	66	6	
+000336ee	206ee	random_address_type	gap_settings.c	40	40	40	0	
+00033716	20716	release_link_data	gap_settings.c	74	74	74	0	
+00033760	20760	current_gap_address	gap_links.c	36	28	35	1	gap_links.o/.srodata
+00033784	20784	current_gap_address_type	gap_links.c	10	10	10	0	
+0003378e	2078e	gap_identity_key	gap_links.c	12	12	12	0	
+0003379a	2079a	gap_signing_key	gap_links.c	12	12	12	0	
+000337a6	207a6	gap_signing_counter	gap_links.c	14	14	14	0	
+000337b4	207b4	advance_sign_counter	gap_links.c	40	36	36	4	
+000337dc	207dc	dispatch_gap_link_event	gap_links.c	72	64	64	8	
+00033824	20824	finish_gap_disconnect	gap_links.c	170	166	166	4	
+000338ce	208ce	post_auth_result	gap_links.c	288	272	272	16	
+000339ee	209ee	post_encryption_state	peer.c	116	4	96	20	transport_hooks.o/.text.apply_release_on_mode_change
+00033a62	20a62	post_pairing_request	gap_links.c	150	148	148	2	
+00033af8	20af8	post_security_request	gap_links.c	104	86	104	0	gap_links.o/.text.apply_register_observer
+00033b60	20b60	post_gap_ready	gap_links.c	136	126	126	10	
+00033be8	20be8	post_gap_parameters	gap_links.c	178	116	162	16	gap_links.o/.text.commit_address.constprop.0
+00033c9a	20c9a	notify_phy	link_services.c	88	88	88	0	
+00033cf2	20cf2	post_connection_established	gap_links.c	188	184	184	4	
+00033dae	20dae	install_private_address	gap_links.c	62	40	60	2	gap_links.o/.text.apply_register_initiator
+00033dec	20dec	post_address_change	gap_links.c	182	138	180	2	gap_links.o/.text.recipient
+00033ea2	20ea2	start_authentication	gap_links.c	222	220	220	2	
+00033f80	20f80	restore_bond	gap_links.c	170	170	170	0	
+0003402a	2102a	bond_gap_parameter	peer.c	32	32	32	0	
+0003404a	2104a	supply_passkey	gap_links.c	84	80	80	4	
+0003409e	2109e	role_initialize_links	link_services.c	10	10	10	0	
+000340a8	210a8	bond_compare_identity	link_services.c	4	4	4	0	
+000340ac	210ac	finish_authentication	gap_links.c	396	306	382	14	gap_links.o/.text.allocate_for_link.constprop.0
+00034238	21238	post_passkey_request	gap_links.c	142	132	132	10	
+000342c6	212c6	post_pairing_inputs	gap_links.c	166	158	158	8	
+0003436c	2136c	release_gap_pending	gap_links.c	32	12	30	2	gap_links.o/.text.apply_register_broadcaster
+0003438c	2138c	post_sign_counter	gap_links.c	122	120	120	2	
+00034406	21406	request_link_security	gap_links.c	74	64	64	10	
+00034450	21450	restore_signing_info	gap_links.c	106	102	102	4	
+000344ba	214ba	bond_reject	link_services.c	42	40	40	2	
+000344e4	214e4	bond_links_active	link_services.c	4	4	4	0	
+000344e8	214e8	disconnect_gap_link	gap_links.c	142	100	138	4	gap_links.o/.text.observe
+00034576	21576	hid_advertising_param	gap_links.c	108	104	104	4	
+000345e2	215e2	reset_gap_task	gap_links.c	72	72	72	0	
+0003462a	2162a	gap_task_events	gap_links.c	1642	1266	1642	0	gap_links.o/.text.parameter_recipient,gap_links.o/.text.disconnect_owned,gap_links.o/.text.store_component
+00034c94	21c94	controller_scan_enable	link_services.c	58	58	58	0	
+00034cce	21cce	initiator_event	gap_observer.c	360	182	322	38	gap_observer.o/.text.insert
+00034e36	21e36	periodic_report	gap_observer.c	160	134	157	3	gap_observer.o/.srodata
+00034ed6	21ed6	cancel_initiation	gap_observer.c	56	46	46	10	
+00034f0e	21f0e	accept_legacy_report	gap_observer.c	578	296	548	30	gap_observer.o/.text.respond_to_signal
+00035150	22150	accept_extended_report	gap_observer.c	608	258	540	68	gap_observer.o/.text.remember,gap_observer.o/.text.empty_cache,gap_observer.o/.text.new_sync_message,gap_observer.o/.text.valid_batch
+000353b0	223b0	sync_established	gap_observer.c	174	134	134	40	
+0003545e	2245e	sync_lost	gap_observer.c	86	52	78	8	gap_observer.o/.text.select_initiator
+000354b4	224b4	clear_scan_cache	gap_observer.c	166	128	128	38	
+0003555a	2255a	scan_timed_out	gap_observer.c	294	240	240	54	
+00035680	22680	enable_observer	gap_observer.c	88	84	84	4	
+000356d8	226d8	observer_command	gap_observer.c	62	60	60	2	
+00035716	22716	legacy_reports	gap_observer.c	272	108	262	10	gap_observer.o/.text.match
+00035826	22826	directed_reports	gap_observer.c	254	90	238	16	gap_observer.o/.text.send_directed
+00035924	22924	extended_reports	gap_observer.c	708	482	668	40	gap_observer.o/.text.send_legacy
+00035be8	22be8	set_initiator_callbacks	gap_observer.c	22	10	10	12	
+00035bfe	22bfe	reset_gap_initiator	gap_observer.c	106	82	82	24	
+00035c68	22c68	configure_observer	gap_observer.c	156	112	156	0	gap_observer.o/.rodata
+00035d04	22d04	discard_advertisement	gap_advertising.c	32	10	10	22	
+00035d24	22d24	primary_setup	gap_advertising.c	48	48	48	0	
+00035d54	22d54	secondary_setup	gap_advertising.c	84	80	80	4	
+00035da8	22da8	apply_extended_advertising	gap_advertising.c	294	182	290	4	gap_advertising.o/.text.notice,hci_host.o/.text.apply_host_start_encryption
+00035ece	22ece	advertising_link_event	gap_advertising.c	208	208	208	0	
+00035f9e	22f9e	advertising_parameter_status	gap_advertising.c	138	62	134	4	att_core.o/.text.acknowledge_received
+00036028	23028	role_start_advertising	gap_advertising.c	372	268	364	8	gap_advertising.o/.text.report_ad_state
+0003619c	2319c	role_stop_advertising	gap_advertising.c	102	2	66	36	gap_advertising.o/.text.register_link_handler
+00036202	23202	advertising_action	gap_advertising.c	280	268	268	12	
+0003631a	2331a	role_enable_primary	gap_advertising.c	38	2	2	36	
+00036340	23340	role_stop_primary	gap_advertising.c	12	2	2	10	
+0003634c	2334c	role_enable_secondary	gap_advertising.c	26	2	2	24	
+00036366	23366	role_stop_secondary	gap_advertising.c	12	2	2	10	
+00036372	23372	role_advertise	gap_advertising.c	258	90	252	6	gap_advertising.o/.text.replace_payload,gap_advertising.o/.text.free_session
+00036474	23474	role_scan_response	gap_advertising.c	258	90	212	46	gap_advertising.o/.text.stop_session
+00036576	23576	role_update_scan	gap_advertising.c	198	100	190	8	gap_advertising.o/.text.notify_parameter
+0003663c	2363c	role_read_advertising	gap_advertising.c	38	8	34	4	gap_advertising.o/.text.apply_role_stop_primary
+00036662	23662	role_read_response	gap_advertising.c	52	8	48	4	gap_advertising.o/.text.apply_role_enable_secondary
+00036696	23696	role_read_scan	gap_advertising.c	52	8	8	44	
+000366ca	236ca	set_identity_address	gap_advertising.c	292	272	272	20	
+000367ee	237ee	attach_peripheral	gap_advertising.c	46	2	2	44	
+0003681c	2381c	reset_gap_advertising	gap_advertising.c	108	76	104	4	gap_advertising.o/.rodata
+00036888	23888	advertising_started	gap_advertising.c	80	44	79	1	gap_advertising.o/.text.apply_role_stop_secondary,gap_advertising.o/.srodata
+000368d8	238d8	advertising_enabled	gap_advertising.c	272	226	271	1	gap_advertising.o/.rodata.properties.0
+000369e8	239e8	primary_status	gap_advertising.c	58	8	50	8	gap_advertising.o/.text.start_periodic.isra.0
+00036a22	23a22	secondary_status	gap_advertising.c	58	8	8	50	
+00036a5c	23a5c	advertising_command	gap_advertising.c	558	432	554	4	gap_advertising.o/.text.read_payload
+00036c8a	23c8a	attach_broadcaster	gap_advertising.c	46	4	4	42	
+00036cb8	23cb8	gap_permissions	gap_service.c	104	48	88	16	bond.o/.text.refresh_lists
+00036d20	23d20	read_gap_attribute	gap_service.c	342	228	228	114	
+00036e76	23e76	write_gap_attribute	gap_service.c	354	294	346	8	gap_service.o/.text.register_gap_once
+00036fd8	23fd8	init_gap_attributes	gap_service.c	348	222	344	4	gap_service.o/.text.attribute,gap_service.o/.rodata
+00037134	24134	configure_gap_value	gap_service.c	278	4	252	26	bond.o/.text.apply_bond_change_subscription
+0003724a	2424a	hid_init_gap	gap_service.c	44	2	2	42	
+00037276	24276	role_initialize_gap	gap_service.c	216	142	142	74	
+0003734e	2434e	att_payload	att_core.c	126	90	122	4	board_services.o/.text.apply_battery_mark_charge
+000373cc	243cc	post_att_message	att_core.c	132	122	122	10	
+00037450	24450	att_collision	att_core.c	82	60	60	22	
+000374a2	244a2	att_start_timeout	gatt_server.c	12	12	12	0	
+000374ae	244ae	cancel_att_timer	att_core.c	50	44	44	6	
+000374e0	244e0	att_acknowledge	att_core.c	48	4	44	4	ll_aux.o/.text.failed_connection
+00037510	24510	post_to_peer	att_core.c	86	78	78	8	
+00037566	24566	install_request_handler	gatt_server.c	6	4	4	2	
+0003756c	2456c	att_mtu_changed	att_core.c	90	64	90	0	bond_slots.o/.srodata.sizes.0
+000375c6	245c6	allocate_att	att_core.c	232	210	228	4	profile_hooks.o/.text.apply_hid_scan_hook
+000376ae	246ae	indicate_changed	att_core.c	148	138	138	10	
+00037742	24742	release_att	att_core.c	28	26	26	2	
+0003775e	2475e	start_att	att_core.c	42	4	38	4	att_core.o/.text.declaration
+00037788	24788	att_events	att_core.c	314	270	306	8	profile_hooks.o/.text.apply_reset_progress
+000378c2	248c2	att_default_result	gatt_server.c	4	4	4	0	
+000378c6	248c6	find_subscription	battery_service.c	36	36	36	0	
+000378ea	248ea	indication_timeout	att_core.c	60	54	54	6	
+00037926	24926	reset_subscriptions	gatt_server.c	32	32	32	0	
+00037946	24946	gatt_default_result	gatt_server.c	4	4	4	0	
+0003794a	2494a	init_gatt_service	att_core.c	214	178	178	36	
+00037a20	24a20	hid_client_config	gatt_server.c	24	18	18	6	
+00037a38	24a38	set_subscription	battery_service.c	60	54	54	6	
+00037a74	24a74	write_subscription	battery_service.c	96	92	92	4	
+00037ad4	24ad4	write_service_cccd	att_core.c	52	44	44	8	
+00037b08	24b08	post_subscribed	att_core.c	94	4	82	12	gatt_read.o/.text.fetch_value
+00037b66	24b66	bond_service_changed	att_core.c	54	50	50	4	
+00037b9c	24b9c	release_prepared	gatt_database.c	80	78	78	2	
+00037bec	24bec	prepared_for	gatt_database.c	48	44	44	4	
+00037c1c	24c1c	lookup_methods	gatt_server.c	24	4	18	6	gatt_server.o/.text.apply_bond_task_start
+00037c34	24c34	lookup_authorizer	gatt_server.c	22	18	18	4	
+00037c4a	24c4a	merge_prepared	gatt_database.c	234	218	218	16	
+00037d34	24d34	service_for	gatt_database.c	28	4	4	24	
+00037d50	24d50	service_length	gatt_server.c	24	18	18	6	
+00037d68	24d68	service_key_size	gatt_server.c	24	22	22	2	
+00037d80	24d80	require_service_access	gatt_database.c	46	44	44	2	
+00037dae	24dae	reset_indication	gatt_server.c	28	28	28	0	
+00037dca	24dca	transaction_for	att_core.c	44	4	4	40	
+00037df6	24df6	transaction_event	att_core.c	152	152	152	0	
+00037e8e	24e8e	att_request	att_core.c	448	408	408	40	
+0003804e	2504e	att_response_sent	att_core.c	40	40	40	0	
+00038076	25076	hid_attribute	gatt_database.c	74	4	64	10	gatt_database.o/.text.check_value_write
+000380c0	250c0	attribute_sink	gatt_database.c	168	160	160	8	
+00038168	25168	commit_prepared	gatt_database.c	256	218	218	38	
+00038268	25268	bond_subscription	gatt_database.c	30	28	28	2	
+00038286	25286	queue_prepared	gatt_database.c	270	184	184	86	
+00038394	25394	handle_write	gatt_database.c	176	126	126	50	
+00038444	25444	send_indication	gatt_database.c	164	138	138	26	
+000384e8	254e8	bond_first_attribute	gatt_database.c	148	126	126	22	
+0003857c	2557c	check_group_range	gatt_database.c	96	86	86	10	
+000385dc	255dc	check_value_range	gatt_database.c	52	2	2	50	
+00038610	25610	check_type_range	gatt_database.c	52	52	52	0	
+00038644	25644	find_information	gatt_database.c	426	316	414	12	gatt_database.o/.text.authorize_write
+000387ee	257ee	send_notification	gatt_database.c	112	92	92	20	
+0003885e	2585e	check_command_access	gatt_database.c	106	54	106	0	att_packets.o/.text.parse_pair
+000388c8	258c8	validate_write	gatt_database.c	54	4	4	50	
+000388fe	258fe	check_prepare_access	gatt_database.c	86	72	72	14	
+00038954	25954	validate_prepare	gatt_database.c	54	52	52	2	
+0003898a	2598a	bond_next_attribute	gatt_database.c	194	192	192	2	
+00038a4c	25a4c	bond_read_attribute	gatt_database.c	746	684	742	4	gatt_database.o/.text.find_service
+00038d36	25d36	read_multiple	gatt_database.c	366	304	304	62	
+00038ea4	25ea4	find_by_value	gatt_database.c	416	370	370	46	
+00039044	26044	can_read_attribute	gatt_read.c	104	104	104	0	
+000390ac	260ac	check_multiple_reads	gatt_read.c	174	118	118	56	
+0003915a	2615a	check_single_read	gatt_read.c	48	48	48	0	
+0003918a	2618a	read_by_group	gatt_read.c	540	376	528	12	gatt_server.o/.text.apply_register_gatt_attributes
+000393a6	263a6	read_by_type	gatt_read.c	430	328	396	34	key_controls.o/.text.apply_clear_input_reports
+00039554	26554	append_service	gatt_server.c	256	248	248	8	
+00039654	26654	register_gatt_attributes	gatt_server.c	124	2	118	6	gatt_server.o/.text.apply_start_gatt,gatt_server.o/.text.apply_lookup_methods
+000396d0	266d0	hid_init_gatt	gatt_server.c	44	4	4	40	
+000396fc	266fc	bond_task_start	gatt_server.c	6	4	4	2	
+00039702	26702	hid_clear_config	gatt_server.c	40	40	40	0	
+0003972a	2672a	clear_gatt_link	gatt_server.c	116	114	114	2	
+0003979e	2679e	init_gatt_server	gatt_server.c	250	222	250	0	gatt_server.o/.text.apply_install_request_handler
+00039898	26898	start_gatt	gatt_server.c	52	2	2	50	
+000398cc	268cc	gatt_events	gatt_server.c	874	642	866	8	gatt_server.o/.text.defer_response,ll_sessions.o/.text.rotate
+00039c36	26c36	reserve_channel	l2cap.c	220	202	202	18	
+00039d12	26d12	channel_by_cid	l2cap.c	44	2	44	0	pin_drivers.o/.text.apply_cfg_save_irq
+00039d3e	26d3e	channel_by_request	l2cap.c	48	2	34	14	l2cap.o/.text.apply_configure_le_buffers
+00039d6e	26d6e	service_by_psm	l2cap.c	44	2	2	42	
+00039d9a	26d9a	channel_by_remote	l2cap.c	60	2	50	10	l2cap.o/.text.apply_channel_by_request
+00039dd6	26dd6	recycle_channel	l2cap.c	78	78	78	0	
+00039e24	26e24	terminate_channel	l2cap.c	40	38	38	2	
+00039e4c	26e4c	channel_expired	l2cap.c	44	34	34	10	
+00039e78	26e78	drop_pending	l2cap.c	88	86	86	2	
+00039ed0	26ed0	describe_stream	l2cap.c	130	120	120	10	
+00039f52	26f52	service_channel_count	l2cap.c	68	2	60	8	l2cap.o/.text.apply_channel_by_cid,l2cap.o/.text.apply_l2cap_mps
+00039f96	26f96	arm_channel	l2cap.c	26	26	26	0	
+00039fb0	26fb0	disarm_channel	l2cap.c	30	30	30	0	
+00039fce	26fce	close_channels	l2cap.c	220	196	196	24	
+0003a0aa	270aa	acl_link_change	l2cap.c	60	58	58	2	
+0003a0e6	270e6	reject_signal	l2cap.c	6	4	4	2	
+0003a0ec	270ec	l2cap_mps	l2cap.c	6	2	2	4	
+0003a0f2	270f2	att_processed	l2cap.c	40	2	32	8	hci_commands.o/.text.apply_hci_start_encryption.isra.0
+0003a11a	2711a	decode_open_request	l2cap_signal.c	94	4	4	90	
+0003a178	27178	decode_credits	l2cap_signal.c	46	4	4	42	
+0003a1a6	271a6	register_gap_handler	l2cap.c	48	42	42	6	
+0003a1d6	271d6	configure_le_buffers	l2cap.c	30	2	2	28	
+0003a1f4	271f4	reserve_l2cap	l2cap.c	42	42	42	0	
+0003a21e	2721e	init_l2cap	l2cap.c	322	4	224	98	l2cap.o/.text.apply_service_channel_count,l2cap.o/.text.apply_channel_by_remote,l2cap.o/.text.apply_service_by_psm,l2cap.o/.text.apply_att_processed
+0003a360	27360	l2cap_task	l2cap.c	200	182	182	18	
+0003a428	27428	decode_reject	l2cap_signal.c	94	94	94	0	
+0003a486	27486	decode_close_request	l2cap_signal.c	46	4	4	42	
+0003a4b4	274b4	decode_close_reply	l2cap_signal.c	46	4	46	0	l2cap_signal.o/.text.encode_words
+0003a4e2	274e2	decode_update_request	l2cap_signal.c	78	4	56	22	l2cap_signal.o/.text.decode
+0003a530	27530	decode_update_reply	l2cap_signal.c	30	4	4	26	
+0003a54e	2754e	accept_channel_request	l2cap_signal.c	252	244	244	8	
+0003a64a	2764a	decode_open_reply	l2cap_signal.c	94	4	4	90	
+0003a6a8	276a8	decode_signal	l2cap_signal.c	34	34	34	0	
+0003a6ca	276ca	unpack_channel	l2cap_signal.c	140	136	136	4	
+0003a756	27756	process_signal_request	l2cap_signal.c	346	336	336	10	
+0003a8b0	278b0	process_signal_reply	l2cap_signal.c	336	4	274	62	l2cap_signal.o/.text.apply_receive_l2cap
+0003aa00	27a00	receive_l2cap	l2cap_signal.c	248	2	208	40	l2cap_signal.o/.text.apply_start_signal
+0003aaf8	27af8	deliver_channel_data	l2cap_data.c	94	94	94	0	
+0003ab56	27b56	notify_channel	l2cap_data.c	122	122	122	0	
+0003abd0	27bd0	stream_credit_event	l2cap_data.c	160	4	116	44	l2cap_data.o/.text.apply_fail_channel
+0003ac70	27c70	notify_open	l2cap_data.c	92	92	92	0	
+0003accc	27ccc	channel_closed	l2cap_data.c	62	2	62	0	ll_events.o/.text.drain
+0003ad0a	27d0a	fail_channel	l2cap_data.c	102	2	2	100	
+0003ad70	27d70	post_channel	l2cap_data.c	50	50	50	0	
+0003ada2	27da2	finish_stream	l2cap_data.c	158	124	124	34	
+0003ae40	27e40	consume_segment	l2cap_data.c	372	350	350	22	
+0003afb4	27fb4	send_channel_data	l2cap_data.c	236	222	222	14	
+0003b0a0	280a0	pump_fixed	l2cap_data.c	112	106	106	6	
+0003b110	28110	send_segment	l2cap_data.c	264	238	238	26	
+0003b218	28218	pump_dynamic	l2cap_data.c	180	4	136	44	l2cap_data.o/.text.apply_att_submit
+0003b2cc	282cc	pump_channels	l2cap_data.c	58	50	50	8	
+0003b306	28306	att_submit	l2cap_data.c	130	2	100	30	l2cap_data.o/.text.apply_channel_closed
+0003b388	28388	send_signal	l2cap_signal.c	138	132	132	6	
+0003b412	28412	start_signal	l2cap_signal.c	188	4	4	184	
+0003b4ce	284ce	encode_close_request	l2cap_signal.c	40	6	6	34	
+0003b4f6	284f6	encode_update_request	l2cap_signal.c	76	6	54	22	l2cap_signal.o/.text.apply_request_channel_close
+0003b542	28542	encode_update_reply	l2cap_signal.c	22	6	6	16	
+0003b558	28558	encode_open_reply	l2cap_signal.c	94	6	6	88	
+0003b5b6	285b6	encode_reject	l2cap_signal.c	98	26	26	72	
+0003b618	28618	encode_close_reply	l2cap_signal.c	40	6	6	34	
+0003b640	28640	respond_open	l2cap_signal.c	166	146	146	20	
+0003b6e6	286e6	request_peer_intervals	l2cap_signal.c	18	16	16	2	
+0003b6f8	286f8	request_channel_close	l2cap_signal.c	42	2	2	40	
+0003b722	28722	role_apply_connection	l2cap_signal.c	22	20	20	2	
+0003b738	28738	send_signal_response	l2cap_signal.c	18	16	16	2	
+0003b74a	2874a	notify_peer_listeners	peer.c	62	50	50	12	
+0003b788	28788	init_peer_table	peer.c	160	150	150	10	
+0003b828	28828	find_peer	battery_service.c	48	42	42	6	
+0003b858	28858	check_link_parameters	battery_service.c	92	48	48	44	
+0003b8b4	288b4	bond_link_for_address	peer.c	126	4	4	122	
+0003b932	28932	peer_for_task	peer.c	60	54	54	6	
+0003b96e	2896e	peer_mtu	peer.c	24	18	18	6	
+0003b986	28986	active_peer_count	peer.c	50	42	42	8	
+0003b9b8	289b8	peer_capacity	peer.c	10	10	10	0	
+0003b9c2	289c2	subscribe_peer_events	peer.c	40	40	40	0	
+0003b9ea	289ea	retire_peer	peer.c	76	68	68	8	
+0003ba36	28a36	connection_mode	peer.c	24	18	18	6	
+0003ba4e	28a4e	peer_has_flags	battery_service.c	48	44	44	4	
+0003ba7e	28a7e	update_peer_mtu	peer.c	40	38	38	2	
+0003baa6	28aa6	visit_peers	battery_service.c	86	8	68	18	battery_service.o/.text.validate_parameters
+0003bafc	28afc	role_link_count	peer.c	66	56	56	10	
+0003bb3e	28b3e	available_peer_timer	peer.c	92	76	76	16	
+0003bb9a	28b9a	create_gap_peer	peer.c	178	166	166	12	
+0003bc4c	28c4c	peer_for_timer	peer.c	54	46	46	8	
+0003bc82	28c82	next_security_peer	peer.c	114	100	100	14	
+0003bcf4	28cf4	pending_security_peer	peer.c	72	66	66	6	
+0003bd3c	28d3c	peer_arm_timeout	peer.c	58	50	50	8	
+0003bd76	28d76	submit_peer_key	peer.c	160	4	130	30	peer.o/.text.apply_post_encryption_state
+0003be16	28e16	release_security_state	peer.c	126	126	126	0	
+0003be94	28e94	end_security_session	peer.c	96	90	90	6	
+0003bef4	28ef4	peer_session_changed	peer.c	52	48	48	4	
+0003bf28	28f28	advance_security_session	peer.c	88	78	78	10	
+0003bf80	28f80	encryption_changed	peer.c	240	198	198	42	
+0003c070	29070	send_security_packet	smp_task.c	92	88	88	4	
+0003c0cc	290cc	fail_pairing	smp_task.c	56	50	50	6	
+0003c104	29104	respond_pairing	smp_task.c	60	2	44	16	smp_task.o/.text.field
+0003c140	29140	get_pair_features	smp_pairing.c	60	4	4	56	
+0003c17c	2917c	start_key_encryption	smp_task.c	22	16	16	6	
+0003c192	29192	derive_dhkey	smp_pairing.c	58	4	4	54	
+0003c1cc	291cc	legacy_confirm	smp_pairing.c	180	170	170	10	
+0003c280	29280	pairing_key_size	smp_pairing.c	32	32	32	0	
+0003c2a0	292a0	decode_pair_features	smp_task.c	280	160	264	16	smp_task.o/.text.apply_respond_pairing
+0003c3b8	293b8	decode_encryption_info	smp_task.c	42	4	38	4	smp_task.o/.text.apply_register_central_security.isra.0
+0003c3e2	293e2	decode_identity_address	smp_task.c	52	48	48	4	
+0003c416	29416	decode_identity_info	smp_task.c	42	4	4	38	
+0003c440	29440	decode_central_id	smp_task.c	60	56	56	4	
+0003c47c	2947c	decode_pair_confirm	smp_task.c	42	4	36	6	smp_task.o/.rodata
+0003c4a6	294a6	decode_pair_failure	smp_task.c	28	28	28	0	
+0003c4c2	294c2	decode_pair_random	smp_task.c	42	4	4	38	
+0003c4ec	294ec	decode_signing_info	smp_task.c	42	4	4	38	
+0003c516	29516	decode_public_key	smp_task.c	44	6	6	38	
+0003c542	29542	decode_dhkey_check	smp_task.c	42	4	38	4	smp_task.o/.text.apply_register_peripheral_security.isra.0
+0003c56c	2956c	receive_smp	smp_task.c	252	156	156	96	
+0003c668	29668	process_smp_message	smp_task.c	356	186	186	170	
+0003c7cc	297cc	make_private_address	smp_pairing.c	84	4	80	4	gatt_database.o/.text.locate_attribute
+0003c820	29820	att_sign	smp_pairing.c	230	228	228	2	
+0003c906	29906	submit_pairing_key	smp_pairing.c	232	232	232	0	
+0003c9ee	299ee	match_private_address	smp_pairing.c	94	92	92	2	
+0003ca4c	29a4c	pair_link	smp_pairing.c	194	180	180	14	
+0003cb0e	29b0e	att_check_signature	smp_pairing.c	336	332	332	4	
+0003cc5e	29c5e	smp_events	smp_task.c	180	172	172	8	
+0003cd12	29d12	init_smp	smp_task.c	90	68	68	22	
+0003cd6c	29d6c	register_central_security	smp_task.c	30	16	16	14	
+0003cd8a	29d8a	register_peripheral_security	smp_task.c	30	16	16	14	
+0003cda8	29da8	start_smp	smp_task.c	42	40	40	2	
+0003cdd2	29dd2	initiator_accept	smp_session.c	632	4	4	628	
+0003d04a	2a04a	initiator_step	smp_session.c	618	76	598	20	smp_session.o/.text.receive_material,smp_session.o/.text.report_oob
+0003d2b4	2a2b4	initiator_distribute	smp_session.c	136	90	128	8	smp_session.o/.text.passkey_bit
+0003d33c	2a33c	initiator_packet	smp_session.c	1040	644	774	266	smp_session.o/.text.encrypt_link
+0003d74c	2a74c	encode_pair_features	smp_messages.c	198	68	162	36	smp_messages.o/.text.apply_send_public_key
+0003d812	2a812	encode_pair_request	smp_messages.c	10	8	8	2	
+0003d81c	2a81c	encode_pair_response	smp_messages.c	10	8	8	2	
+0003d826	2a826	encode_pair_confirm	smp_messages.c	48	10	10	38	
+0003d856	2a856	encode_pair_random	smp_messages.c	48	10	10	38	
+0003d886	2a886	encode_encryption_info	smp_messages.c	48	10	10	38	
+0003d8b6	2a8b6	encode_master_identity	smp_messages.c	68	62	62	6	
+0003d8fa	2a8fa	encode_identity_key	smp_messages.c	48	10	10	38	
+0003d92a	2a92a	encode_identity_address	smp_messages.c	58	54	54	4	
+0003d964	2a964	encode_signing_key	smp_messages.c	48	10	10	38	
+0003d994	2a994	encode_public_key	smp_messages.c	50	12	12	38	
+0003d9c6	2a9c6	encode_dhkey_check	smp_messages.c	48	10	10	38	
+0003d9f6	2a9f6	encode_pair_failure	smp_messages.c	26	26	26	0	
+0003da10	2aa10	encode_security_request	smp_messages.c	26	26	26	0	
+0003da2a	2aa2a	send_pair_request	smp_messages.c	48	46	46	2	
+0003da5a	2aa5a	send_pair_response	smp_messages.c	48	46	46	2	
+0003da8a	2aa8a	send_pair_confirm	smp_messages.c	52	52	52	0	
+0003dabe	2aabe	send_pair_random	smp_messages.c	52	52	52	0	
+0003daf2	2aaf2	send_public_key	smp_messages.c	96	2	48	48	smp_messages.o/.text.encode_octets
+0003db52	2ab52	send_dhkey_check	smp_messages.c	588	456	456	132	
+0003dd9e	2ad9e	send_encryption_info	smp_messages.c	16	16	16	0	
+0003ddae	2adae	send_identity_address	smp_messages.c	56	54	54	2	
+0003dde6	2ade6	send_identity_key	smp_messages.c	16	16	16	0	
+0003ddf6	2adf6	send_master_identity	smp_messages.c	56	54	54	2	
+0003de2e	2ae2e	send_signing_key	smp_messages.c	16	16	16	0	
+0003de3e	2ae3e	responder_step	smp_session.c	734	96	604	130	smp_session.o/.text.distribute_keys
+0003e11c	2b11c	responder_key	smp_session.c	422	372	372	50	
+0003e2c2	2b2c2	responder_packet	smp_session.c	1782	730	1760	22	smp_session.o/.text.negotiate_features,smp_session.o/.text.prepare_confirm,smp_session.o/.text.first_key,smp_session.o/.text.address_block
+0003e9b8	2b9b8	smp_xor_block	smp_blocks.c	40	40	40	0	
+0003e9e0	2b9e0	smp_shift_block	smp_blocks.c	46	40	40	6	
+0003ea0e	2ba0e	smp_pad_block	smp_blocks.c	56	44	44	12	
+0003ea46	2ba46	smp_subkeys	smp_blocks.c	212	150	150	62	
+0003eb1a	2bb1a	smp_mix_block	smp_blocks.c	36	36	36	0	
+0003eb3e	2bb3e	smp_ah	smp_blocks.c	144	144	144	0	
+0003ebce	2bbce	smp_c1	smp_blocks.c	324	320	320	4	
+0003ed12	2bd12	smp_s1	smp_blocks.c	150	150	150	0	
+0003eda8	2bda8	smp_cmac	smp_blocks.c	370	348	348	22	
+0003ef1a	2bf1a	post_connected	hci_receive.c	202	184	184	18	
+0003efe4	2bfe4	post_connection_update	events.c	96	96	96	0	
+0003f044	2c044	post_remote_features	events.c	102	102	102	0	
+0003f0aa	2c0aa	post_request_05	events.c	100	100	100	0	
+0003f10e	2c10e	post_link_parameters	events.c	96	96	96	0	
+0003f16e	2c16e	reply_link_parameters	hci_receive.c	66	66	66	0	
+0003f1b0	2c1b0	post_link_lengths	events.c	96	96	96	0	
+0003f210	2c210	post_enhanced_connected	hci_receive.c	296	226	278	18	hci_receive.o/.text.set_address
+0003f338	2c338	post_phy	events.c	88	88	88	0	
+0003f390	2c390	post_sync	events.c	156	156	156	0	
+0003f42c	2c42c	post_sync_lost	hci_receive.c	64	64	64	0	
+0003f46c	2c46c	post_scan_timeout	hci_receive.c	58	58	58	0	
+0003f4a6	2c4a6	post_advertising_end	events.c	88	88	88	0	
+0003f4fe	2c4fe	post_scanner	events.c	108	108	108	0	
+0003f56a	2c56a	post_channel_selection	hci_receive.c	72	72	72	0	
+0003f5b2	2c5b2	post_disconnect	events.c	72	72	72	0	
+0003f5fa	2c5fa	post_security_state	events.c	80	80	80	0	
+0003f64a	2c64a	post_version	events.c	90	90	90	0	
+0003f6a4	2c6a4	post_completion	events.c	98	98	98	0	
+0003f706	2c706	post_command_status	events.c	72	72	72	0	
+0003f74e	2c74e	post_hardware_error	hci_receive.c	62	62	62	0	
+0003f78c	2c78c	post_security_refresh	events.c	74	74	74	0	
+0003f7d6	2c7d6	post_completed_packets	hci_receive.c	64	6	6	58	
+0003f816	2c816	deliver_inbound_packet	hci_receive.c	598	464	568	30	hci_receive.o/.text.apply_post_completed_packets.isra.0
+0003fa6c	2ca6c	issue_disconnect	hci_host.c	4	4	4	0	
+0003fa70	2ca70	smp_disconnect	hci_host.c	4	4	4	0	
+0003fa74	2ca74	gap_controller_param58	hci_host.c	4	4	4	0	
+0003fa78	2ca78	gap_controller_param59	hci_host.c	4	4	4	0	
+0003fa7c	2ca7c	host_credit_update	hci_host.c	16	16	16	0	
+0003fa8c	2ca8c	query_controller_address	hci_host.c	4	4	4	0	
+0003fa90	2ca90	query_le_buffers	hci_host.c	4	4	4	0	
+0003fa94	2ca94	apply_random_address	hci_host.c	4	4	4	0	
+0003fa98	2ca98	legacy_enable	hci_host.c	4	4	4	0	
+0003fa9c	2ca9c	cancel_le_create	hci_host.c	4	4	4	0	
+0003faa0	2caa0	clear_accept_list	hci_host.c	4	4	4	0	
+0003faa4	2caa4	accept_identity	hci_host.c	4	4	4	0	
+0003faa8	2caa8	update_peer_intervals	hci_host.c	4	4	4	0	
+0003faac	2caac	request_le_random	hci_host.c	4	4	4	0	
+0003fab0	2cab0	host_start_encryption	hci_host.c	16	4	4	12	
+0003fac0	2cac0	smp_key_reply	hci_host.c	4	4	4	0	
+0003fac4	2cac4	smp_key_unavailable	hci_host.c	4	4	4	0	
+0003fac8	2cac8	accept_intervals	hci_host.c	4	4	4	0	
+0003facc	2cacc	reject_intervals	hci_host.c	4	4	4	0	
+0003fad0	2cad0	resolve_identity	hci_host.c	4	4	4	0	
+0003fad4	2cad4	clear_resolving_list	hci_host.c	4	4	4	0	
+0003fad8	2cad8	bond_enable_resolver	hci_host.c	4	4	4	0	
+0003fadc	2cadc	gap_rotation_period	hci_host.c	4	4	4	0	
+0003fae0	2cae0	role_configure_phy	hci_host.c	4	4	4	0	
+0003fae4	2cae4	gap_phy_update	hci_host.c	4	4	4	0	
+0003fae8	2cae8	controller_advertising_setup	hci_receive.c	70	58	58	12	
+0003fb2e	2cb2e	write_ad_data	hci_host.c	4	4	4	0	
+0003fb32	2cb32	write_response_data	hci_host.c	4	4	4	0	
+0003fb36	2cb36	controller_advertising_enable	hci_host.c	4	4	4	0	
+0003fb3a	2cb3a	set_periodic_intervals	hci_host.c	4	4	4	0	
+0003fb3e	2cb3e	write_periodic_data	hci_host.c	4	4	4	0	
+0003fb42	2cb42	periodic_enable	hci_host.c	4	4	4	0	
+0003fb46	2cb46	set_extended_scan	hci_host.c	4	4	4	0	
+0003fb4a	2cb4a	set_cte_parameters	hci_host.c	4	4	4	0	
+0003fb4e	2cb4e	secondary_enable	hci_host.c	4	4	4	0	
+0003fb52	2cb52	submit_acl_packet	hci_host.c	4	4	4	0	
+0003fb56	2cb56	peer_intervals_valid	ll_transmit.c	76	72	72	4	
+0003fba2	2cba2	prepare_peer_intervals	ll_transmit.c	38	38	38	0	
+0003fbc8	2cbc8	ll_extended_rejection	ll_transmit.c	286	280	280	6	
+0003fce6	2cce6	ll_send_terminate	ll_transmit.c	50	2	2	48	
+0003fd18	2cd18	ll_send_start_request	ll_transmit.c	34	34	34	0	
+0003fd3a	2cd3a	ll_send_start_response	ll_transmit.c	34	34	34	0	
+0003fd5c	2cd5c	ll_send_unknown	ll_transmit.c	38	38	38	0	
+0003fd82	2cd82	ll_send_pause_response	ll_transmit.c	34	34	34	0	
+0003fda4	2cda4	ll_send_version	ll_transmit.c	134	116	116	18	
+0003fe2a	2ce2a	ll_send_reject	ll_transmit.c	38	38	38	0	
+0003fe50	2ce50	ll_send_extended_reject	ll_transmit.c	42	2	2	40	
+0003fe7a	2ce7a	ll_send_ping_request	ll_transmit.c	46	46	46	0	
+0003fea8	2cea8	ll_send_ping_response	ll_transmit.c	26	26	26	0	
+0003fec2	2cec2	ll_send_phy_request	ll_transmit.c	138	18	114	24	ll_transmit.o/.text.build_encryption_response
+0003ff4c	2cf4c	ll_send_phy_response	ll_transmit.c	146	18	124	22	ll_transmit.o/.text.build_terminate,ll_transmit.o/.text.build_clock_response.isra.0
+0003ffde	2cfde	ll_send_min_channels	ll_transmit.c	72	14	70	2	ll_transmit.o/.text.build_extended_reject
+00040026	2d026	ll_send_clock_request	ll_transmit.c	44	44	44	0	
+00040052	2d052	ll_send_clock_response	ll_transmit.c	46	14	42	4	transport_hooks.o/.text.apply_current_link
+00040080	2d080	ll_send_stream_response	ll_transmit.c	132	132	132	0	
+00040104	2d104	ll_send_power_request	ll_transmit.c	130	118	118	12	
+00040186	2d186	ll_send_power_response	ll_transmit.c	106	104	104	2	
+000401f0	2d1f0	ll_send_encryption_response	ll_transmit.c	88	2	86	2	ll_transmit.o/.text.build_min_channels.isra.0
+00040248	2d248	ll_send_features	ll_transmit.c	80	80	80	0	
+00040298	2d298	ll_send_peripheral_features	ll_transmit.c	80	80	80	0	
+000402e8	2d2e8	ll_send_parameters_request	ll_transmit.c	172	6	156	16	bond.o/.text.change_scan
+00040394	2d394	ll_send_parameters_response	ll_transmit.c	160	6	6	154	
+00040434	2d434	ll_send_classification	ll_parameters.c	48	14	46	2	ll_parameters.o/.text.preferred_phy
+00040464	2d464	ll_read_parameters	ll_parameters.c	248	6	174	74	ll_parameters.o/.text.prepare_length
+0004055c	2d55c	ll_send_cte	ll_parameters.c	82	16	82	0	ll_parameters.o/.text.power_report
+000405ae	2d5ae	ll_limits	ll_parameters.c	142	134	134	8	
+0004063c	2d63c	ll_update_indication	ll_parameters.c	214	208	208	6	
+00040712	2d712	ll_terminate	ll_parameters.c	36	36	36	0	
+00040736	2d736	ll_encryption_response	ll_parameters.c	160	160	160	0	
+000407d6	2d7d6	ll_start_encryption	ll_parameters.c	46	46	46	0	
+00040804	2d804	ll_encryption_started	ll_parameters.c	68	48	48	20	
+00040848	2d848	ll_unknown_response	ll_parameters.c	300	232	232	68	
+00040974	2d974	ll_pause_request	ll_parameters.c	44	4	4	40	
+000409a0	2d9a0	ll_pause_response	ll_parameters.c	114	72	112	2	ll_parameters.o/.text.encode_channels.isra.0
+00040a12	2da12	ll_version_indication	ll_parameters.c	166	164	164	2	
+00040ab8	2dab8	ll_rejection	ll_parameters.c	178	2	174	4	peer.o/.text.apply_submit_peer_key
+00040b6a	2db6a	ll_ping_request	ll_parameters.c	84	78	78	6	
+00040bbe	2dbbe	ll_ping_response	ll_parameters.c	50	48	48	2	
+00040bf0	2dbf0	ll_phy_request	ll_parameters.c	424	216	412	12	ll_parameters.o/.text.handle_rejection
+00040d98	2dd98	ll_phy_response	ll_parameters.c	340	114	308	32	ll_parameters.o/.text.choose_phys
+00040eec	2deec	ll_phy_update	ll_parameters.c	138	132	132	6	
+00040f76	2df76	ll_periodic_sync	ll_parameters.c	44	44	44	0	
+00040fa2	2dfa2	ll_cte_request	ll_parameters.c	150	146	146	4	
+00041038	2e038	ll_clock_request	ll_parameters.c	66	66	66	0	
+0004107a	2e07a	ll_clock_response	ll_parameters.c	74	74	74	0	
+000410c4	2e0c4	ll_power_response	ll_parameters.c	222	176	176	46	
+000411a2	2e1a2	ll_power_change	ll_parameters.c	172	102	102	70	
+0004124e	2e24e	ll_reporting	ll_parameters.c	178	166	166	12	
+00041300	2e300	ll_send_length_request	ll_parameters.c	210	54	146	64	ll_parameters.o/.text.prepare_cte.isra.0
+000413d2	2e3d2	ll_send_length_response	ll_parameters.c	218	78	206	12	peer.o/.text.apply_bond_link_for_address
+000414ac	2e4ac	ll_read_classification	ll_parameters.c	58	58	58	0	
+000414e6	2e4e6	ll_parameters_response	ll_parameters.c	242	68	242	0	ll_transmit.o/.text.send_parameters
+000415d8	2e5d8	ll_parameters_request	ll_parameters.c	238	230	230	8	
+000416c6	2e6c6	ll_peripheral_features	ll_parameters.c	144	138	138	6	
+00041756	2e756	ll_features_response	link_control.c	144	86	86	58	
+000417e6	2e7e6	ll_features_request	link_control.c	148	90	124	24	link_control.o/.text.be32
+0004187a	2e87a	ll_channel_map	link_control.c	98	92	92	6	
+000418dc	2e8dc	ll_encryption_request	link_control.c	364	232	338	26	link_control.o/.text.load_context
+00041a48	2ea48	ll_power_request	link_control.c	320	298	298	22	
+00041b88	2eb88	ll_length_response	link_control.c	104	104	104	0	
+00041bf0	2ebf0	ll_length_request	link_control.c	86	86	86	0	
+00041c46	2ec46	ll_unavailable_27	ll_exchange.c	4	4	4	0	
+00041c4a	2ec4a	ll_unavailable_28	ll_exchange.c	4	4	4	0	
+00041c4e	2ec4e	ll_unavailable_31	ll_exchange.c	4	4	4	0	
+00041c52	2ec52	ll_unavailable_32	ll_exchange.c	4	4	4	0	
+00041c56	2ec56	ll_unavailable_33	ll_exchange.c	4	4	4	0	
+00041c5a	2ec5a	ll_unavailable_34	ll_exchange.c	4	4	4	0	
+00041c5e	2ec5e	ll_unavailable_38	ll_exchange.c	4	4	4	0	
+00041c62	2ec62	ll_unavailable_39	ll_exchange.c	4	4	4	0	
+00041c66	2ec66	ll_empty_fragment	ll_exchange.c	28	28	28	0	
+00041c82	2ec82	radio_restart_scan	link_control.c	326	292	292	34	
+00041dc8	2edc8	radio_stop_scan	link_control.c	212	174	174	38	
+00041e9c	2ee9c	scan_remember	link_control.c	188	178	178	10	
+00041f58	2ef58	scan_forget_all	link_control.c	76	54	54	22	
+00041fa4	2efa4	ble_clear_current	link_control.c	18	18	18	0	
+00041fb6	2efb6	radio_block_operation	link_control.c	68	64	64	4	
+00041ffa	2effa	radio_rx_context	link_control.c	126	46	46	80	
+00042078	2f078	radio_tx_context	link_control.c	138	58	58	80	
+00042102	2f102	radio_restore_path	radio_path.c	176	152	152	24	
+000421b2	2f1b2	radio_power_level	link_services.c	108	4	86	22	link_services.o/.text.apply_radio_set_callbacks,link_services.o/.text.apply_radio_request_save,link_services.o/.text.apply_mark_and_start
+0004221e	2f21e	radio_power_code	radio_path.c	102	76	76	26	
+00042284	2f284	radio_transmit_window	radio_path.c	334	190	304	30	radio_path.o/.text.assign_irqs,radio_path.o/.text.standby
+000423d2	2f3d2	radio_receive_window	radio_path.c	268	254	254	14	
+000424de	2f4de	radio_set_preamble	radio_path.c	82	78	78	4	
+00042530	2f530	radio_resume	radio_path.c	166	148	148	18	
+000425d6	2f5d6	radio_idle	radio_path.c	118	82	82	36	
+0004264c	2f64c	radio_operation	radio_path.c	226	146	226	0	radio_path.o/.text.set_divider,radio_path.o/.srodata.nonnegative.0
+0004272e	2f72e	start_test_channel	radio_path.c	288	232	232	56	
+0004284e	2f84e	radio_new_address	radio_path.c	216	162	162	54	
+00042926	2f926	refresh_radio_state	radio_path.c	218	114	114	104	
+00042a00	2fa00	radio_link_init	radio_path.c	110	64	104	6	radio_path.o/.text.enable_receiver
+00042a6e	2fa6e	radio_prepare_timer	radio_path.c	84	60	60	24	
+00042ac2	2fac2	radio_select	radio_path.c	190	146	146	44	
+00042b80	2fb80	radio_clear	radio_path.c	32	30	30	2	
+00042ba0	2fba0	radio_probe_complete	radio_path.c	414	332	332	82	
+00042d3e	2fd3e	rf_set_config	radio_path.c	416	324	378	38	radio_path.o/.text.map_banks
+00042ede	2fede	radio_probe	radio_path.c	696	482	570	126	radio_path.o/.text.enable_modem
+00043196	30196	radio_exchange_start	stack.c	518	456	514	4	gap_links.o/.text.accepted
+0004339c	3039c	radio_completion_irq	stack.c	1396	716	1396	0	ble_peripheral.o/.text.publish_name,stack.o/.text.track_timing,stack.o/.text.trim_latch,stack.o/.text.enable_modem,stack.o/.srodata.repeats.0
+00043910	30910	radio_exchange_stop	stack.c	156	142	142	14	
+000439ac	309ac	radio_exchange_finish	stack.c	144	132	132	12	
+00043a3c	30a3c	radio_probe_until_reply	stack.c	338	320	320	18	
+00043b8e	30b8e	radio_task_events	stack.c	268	226	226	42	
+00043c9a	30c9a	radio_task_init	stack.c	78	52	52	26	
+00043ce8	30ce8	radio_reset_pulse	stack.c	48	6	6	42	
+00043d18	30d18	radio_set_defaults	stack.c	370	348	368	2	gap_links.o/.text.apply_register_peripheral
+00043e8a	30e8a	radio_trim_latch	stack.c	140	6	124	16	ble_advertiser.o/.text.scan_response
+00043f16	30f16	radio_aux_start	stack.c	54	8	54	0	stack.o/.text.pulse_train
+00043f4c	30f4c	radio_build_curve	stack.c	3328	418	1124	2204	ble_peripheral.o/.text.shortened_scan_response,stack.o/.text.decode_frame,hid_profile.o/.text.write_profile,stack.o/.text.sample,stack.o/.text.set_curve_point,stack.o/.text.init_exchange,gap_links.o/.text.allocate_notice.constprop.0,gap_links.o/.text.send_requirements,stack.o/.text.retry_exchange
+00044c4c	31c4c	enable_controller_flag	hci_commands.c	16	2	2	14	
+00044c5c	31c5c	hci_disconnect	hci_commands.c	24	16	16	8	
+00044c74	31c74	hci_link_command	hci_commands.c	4	2	2	2	
+00044c78	31c78	hci_validate_counts	hci_commands.c	52	4	44	8	hci_commands.o/.text.apply_hci_set_phy
+00044cac	31cac	hci_flow_mode	hci_commands.c	42	42	42	0	
+00044cd6	31cd6	hci_public_address	hci_commands.c	38	36	36	2	
+00044cfc	31cfc	hci_read_buffer_size	hci_commands.c	38	36	36	2	
+00044d22	31d22	hci_random_address	hci_commands.c	36	34	34	2	
+00044d46	31d46	hci_advertising_enable	hci_commands.c	36	36	36	0	
+00044d6a	31d6a	hci_cancel_connection	hci_commands.c	34	34	34	0	
+00044d8c	31d8c	hci_clear_filter	hci_commands.c	36	36	36	0	
+00044db0	31db0	hci_add_filter	hci_commands.c	36	36	36	0	
+00044dd4	31dd4	hci_connection_update	hci_commands.c	30	4	22	8	hci_commands.o/.text.apply_enable_controller_flag
+00044df2	31df2	hci_random_bytes	hci_commands.c	36	36	36	0	
+00044e16	31e16	hci_start_encryption	hci_commands.c	24	16	16	8	
+00044e2e	31e2e	hci_long_key	hci_commands.c	48	48	48	0	
+00044e5e	31e5e	hci_reject_key	hci_commands.c	48	48	48	0	
+00044e8e	31e8e	hci_parameter_reply	hci_commands.c	50	50	50	0	
+00044ec0	31ec0	hci_reject_parameters	hci_commands.c	50	50	50	0	
+00044ef2	31ef2	hci_add_resolving	hci_commands.c	38	38	38	0	
+00044f18	31f18	hci_clear_resolving	hci_commands.c	38	38	38	0	
+00044f3e	31f3e	hci_resolution_enable	hci_commands.c	38	38	38	0	
+00044f64	31f64	hci_private_timeout	hci_commands.c	38	38	38	0	
+00044f8a	31f8a	hci_default_phy	hci_commands.c	38	38	38	0	
+00044fb0	31fb0	hci_set_phy	hci_commands.c	32	2	2	30	
+00044fd0	31fd0	hci_extended_data	hci_commands.c	38	38	38	0	
+00044ff6	31ff6	hci_scan_response	hci_commands.c	38	38	38	0	
+0004501c	3201c	hci_extended_enable	hci_commands.c	38	38	38	0	
+00045042	32042	hci_periodic_parameters	hci_commands.c	38	38	38	0	
+00045068	32068	hci_periodic_payload	hci_commands.c	38	38	38	0	
+0004508e	3208e	hci_periodic_enable	hci_commands.c	38	38	38	0	
+000450b4	320b4	hci_extended_scan_enable	hci_commands.c	38	38	38	0	
+000450da	320da	hci_buffer_limit	hci_commands.c	12	12	12	0	
+000450e6	320e6	hci_cte_parameters	hci_commands.c	38	38	38	0	
+0004510c	3210c	hci_cte_enable	hci_commands.c	38	38	38	0	
+00045132	32132	radio_set_extended_adv	stack.c	96	96	96	0	
+00045192	32192	radio_prbs9	stack.c	82	66	66	16	
+000451e4	321e4	radio_prbs15	stack.c	90	66	82	8	gap_links.o/.text.advertise
+0004523e	3223e	radio_test_payload	stack.c	296	202	288	8	stack.o/.text.aux_start,gap_links.o/.text.discard_pending
+00045366	32366	rf_apply_power	ble_host.c	158	142	142	16	
+00045404	32404	ble_disconnect	ble_host.c	92	76	76	16	
+00045460	32460	ble_link_command	ble_host.c	40	40	40	0	
+00045488	32488	ble_read_address	ble_host.c	36	36	36	0	
+000454ac	324ac	ble_read_limits	ble_host.c	38	38	38	0	
+000454d2	324d2	ble_set_random_address	ble_host.c	176	126	172	4	ble_host.o/.text.disconnect_iso
+00045582	32582	ble_advertising_enable	ble_host.c	250	250	250	0	
+0004567c	3267c	ble_cancel_connection	ble_host.c	40	36	36	4	
+000456a4	326a4	ble_parameters_reply	ble_host.c	336	286	286	50	
+000457f4	327f4	ble_parameters_reject	ble_host.c	64	64	64	0	
+00045834	32834	ble_allow_peer	ble_host.c	140	86	136	4	ble_advertiser.o/.text.cancel_timer
+000458c0	328c0	ble_change_parameters	ble_host.c	370	296	358	12	ble_host.o/.text.store_key
+00045a32	32a32	ble_allow_clear	ble_host.c	84	26	84	0	ble_host.o/.text.busy
+00045a86	32a86	ble_random_octets	ble_host.c	54	54	54	0	
+00045abc	32abc	ble_begin_encryption	ble_host.c	338	128	332	6	ll_transmit.o/.text.phy_offer
+00045c0e	32c0e	ble_long_key	ble_host.c	300	74	214	86	ble_host.o/.text.inadequate_interval.isra.0,ble_host.o/.text.refresh_scan_address
+00045d3a	32d3a	ble_no_key	ble_host.c	80	80	80	0	
+00045d8a	32d8a	ble_resolving_add	ble_host.c	180	158	158	22	
+00045e3e	32e3e	ble_resolving_clear	ble_host.c	76	34	68	8	key_controls.o/.text.apply_mods_up
+00045e8a	32e8a	ble_resolution_enable	ble_host.c	96	68	96	0	ble_host.o/.text.legacy_active
+00045eea	32eea	ble_private_timeout	ble_host.c	78	70	70	8	
+00045f38	32f38	ble_default_phy	ble_host.c	72	60	60	12	
+00045f80	32f80	ble_update_phy	ble_host.c	120	114	114	6	
+00045ff8	32ff8	configure_extended_adv	ble_host.c	822	712	812	10	ble_host.o/.text.using_filter
+0004632e	3332e	ble_extended_data	ble_host.c	366	8	8	358	
+0004649c	3349c	ble_extended_response	ble_host.c	416	8	350	66	ble_host.o/.text.payload
+0004663c	3363c	ble_extended_enable	ble_host.c	424	360	422	2	ble_host.o/.text.update_cte
+000467e4	337e4	ble_periodic_parameters	ble_host.c	244	168	230	14	ble_host.o/.text.too_long
+000468d8	338d8	ble_periodic_data	ble_host.c	356	208	336	20	ble_host.o/.text.prepare_update,ble_host.o/.text.advance_id
+00046a3c	33a3c	ble_periodic_enable	ble_host.c	276	242	242	34	
+00046b50	33b50	ble_extended_scan	ble_host.c	172	150	164	8	profile_hooks.o/.text.apply_store_pair
+00046bfc	33bfc	ble_cte_parameters	ble_host.c	148	142	142	6	
+00046c90	33c90	ble_cte_enable	ble_host.c	52	18	18	34	
+00046cc4	33cc4	ble_submit_acl	ble_host.c	188	184	184	4	
+00046d80	33d80	hci_event_disconnect	hci_events.c	4	4	4	0	
+00046d84	33d84	hci_event_security	hci_events.c	4	4	4	0	
+00046d88	33d88	hci_event_version	hci_events.c	4	4	4	0	
+00046d8c	33d8c	forward_46d8c	hci_events.c	4	4	4	0	
+00046d90	33d90	hci_event_status	hci_events.c	4	4	4	0	
+00046d94	33d94	hci_event_completed_packets	hci_events.c	4	4	4	0	
+00046d98	33d98	hci_event_error	hci_events.c	4	4	4	0	
+00046d9c	33d9c	hci_event_refresh	hci_events.c	4	4	4	0	
+00046da0	33da0	hci_unused_46da0	hci_events.c	2	2	2	0	
+00046da2	33da2	hci_event_inbound_packet	hci_events.c	4	4	4	0	
+00046da6	33da6	hci_event_connected	hci_events.c	10	10	10	0	
+00046db0	33db0	hci_event_parameters	hci_events.c	4	4	4	0	
+00046db4	33db4	hci_event_features	hci_events.c	4	4	4	0	
+00046db8	33db8	hci_event_key_request	hci_events.c	4	4	4	0	
+00046dbc	33dbc	hci_event_remote_parameters	hci_events.c	4	4	4	0	
+00046dc0	33dc0	hci_event_reply_parameters	hci_events.c	4	4	4	0	
+00046dc4	33dc4	hci_event_lengths	hci_events.c	4	4	4	0	
+00046dc8	33dc8	hci_event_enhanced_connected	hci_events.c	22	22	22	0	
+00046dde	33dde	hci_event_phy	hci_events.c	4	4	4	0	
+00046de2	33de2	hci_event_sync	hci_events.c	4	4	4	0	
+00046de6	33de6	hci_event_sync_lost	hci_events.c	4	4	4	0	
+00046dea	33dea	hci_event_scan_timeout	hci_events.c	4	4	4	0	
+00046dee	33dee	hci_event_advertising_end	hci_events.c	4	4	4	0	
+00046df2	33df2	hci_event_scanner	hci_events.c	4	4	4	0	
+00046df6	33df6	hci_event_channel_selection	hci_events.c	4	4	4	0	
+00046dfa	33dfa	hci_unused_46dfa	hci_events.c	2	2	2	0	
+00046dfc	33dfc	hci_unused_46dfc	hci_events.c	2	2	2	0	
+00046dfe	33dfe	bond_invert24	bond_slots.c	36	36	36	0	
+00046e22	33e22	bond_slot_flags	bond_slots.c	42	42	42	0	
+00046e4c	33e4c	bond_count	bond_slots.c	80	72	72	8	
+00046e9c	33e9c	bond_reset_selection	bond_slots.c	52	38	38	14	
+00046ed0	33ed0	bond_remove_slot	bond_slots.c	314	210	306	8	bond.o/.text.read_record
+0004700a	3400a	bond_remove_all	bond.c	42	42	42	0	
+00047034	34034	bond_rebuild_filter	bond.c	84	70	70	14	
+00047088	34088	bond_rebuild_resolver	bond.c	124	60	60	64	
+00047104	34104	bond_set_privacy	bond.c	40	38	38	2	
+0004712c	3412c	bond_reload	bond.c	150	80	80	70	
+000471c2	341c2	bond_notify_peer	bond.c	12	8	8	4	
+000471ce	341ce	bond_restore_key	bond.c	116	112	112	4	
+00047242	34242	bond_start_pairing	bond.c	350	194	328	22	bond.o/.text.apply_bond_set_subscription
+000473a0	343a0	bond_find_address	bond.c	74	68	68	6	
+000473ea	343ea	bond_store_step	bond.c	448	394	394	54	
+000475aa	345aa	bond_read_address	bond.c	74	22	50	24	bond.o/.text.apply_bond_initialize
+000475f4	345f4	bond_state_event	bond.c	72	66	66	6	
+0004763c	3463c	bond_flag_slot	bond.c	120	82	116	4	bond.o/.text.role_error
+000476b4	346b4	bond_change_subscription	bond.c	242	4	194	48	bond.o/.text.bond_message
+000477a6	347a6	bond_prepare	bond.c	346	292	342	4	att_packets.o/.text.match_short_uuid
+00047900	34900	bond_erase_records	bond.c	296	204	292	4	transport_hooks.o/.text.apply_radio_tagged_pointer
+00047a28	34a28	hid_parameter	bond.c	266	234	262	4	bond.o/.text.set_link_state
+00047b32	34b32	bond_process_removals	bond.c	154	140	140	14	
+00047bcc	34bcc	bond_lookup	bond.c	228	228	228	0	
+00047cb0	34cb0	bond_central_connected	bond.c	122	4	94	28	bond.o/.text.apply_hid_start_role
+00047d2a	34d2a	bond_mark_changed	bond.c	136	4	116	20	key_devices.o/.text.apply_scan_matrix
+00047db2	34db2	bond_set_subscription	bond.c	118	4	118	0	link_services.o/.text.apply_radio_power_level
+00047e28	34e28	bond_register_callbacks	bond.c	38	36	36	2	
+00047e4e	34e4e	hid_passcode_reply	bond.c	70	70	70	0	
+00047e94	34e94	bond_request_security	bond.c	24	2	20	4	bond.o/.text.apply_bond_notify_peer.isra.0
+00047eac	34eac	bond_link_up	bond.c	328	14	304	24	bond.o/.text.role_parameter.isra.0
+00047ff4	34ff4	bond_initialize	bond.c	24	4	16	8	bond.o/.text.commit
+0004800c	3500c	bond_refresh_identities	bond.c	172	114	162	10	bond.o/.text.apply_bond_request_security
+000480b8	350b8	hid_set_bond	bond.c	1334	1278	1278	56	
+000485ee	355ee	bond_gap_event	bond.c	736	4	720	16	bond.o/.text.apply_bond_link_up.isra.0,bond.o/.text.basic_role,att_core.o/.text.register_att_handler
+000488ce	358ce	bond_task	bond.c	432	270	420	12	att_core.o/.text.post_cccd_change
+00048a7e	35a7e	role_gap_event	bond.c	688	624	624	64	
+00048d2e	35d2e	role_message	bond.c	96	94	94	2	
+00048d8e	35d8e	role_task	bond.c	530	508	508	22	
+00048fa0	35fa0	request_connection_update	bond.c	106	106	106	0	
+0004900a	3600a	hid_start_role	bond.c	86	4	86	0	rtc.o/.text.apply_rtc_enable_irq
+00049060	36060	role_register	bond.c	244	244	244	0	
+00049154	36154	role_defaults	bond.c	90	90	90	0	
+000491ae	361ae	hid_get_role	bond.c	252	190	190	62	
+000492aa	362aa	hid_set_role	bond.c	694	620	692	2	bond.o/.text.empty
+00049560	36560	hid_disconnect	att_packets.c	36	36	36	0	
+00049584	36584	request_phy_update	att_packets.c	4	4	4	0	
+00049588	36588	prepare_ble_controller	att_packets.c	112	110	110	2	
+000495f8	365f8	ble_pool_free_capacity	radio_nv.c	36	32	32	4	
+0004961c	3661c	ble_pool_begin	radio_nv.c	110	102	102	8	
+0004968a	3668a	ble_largest_block	att_packets.c	40	36	36	4	
+000496b2	366b2	shift_l2cap	att_packets.c	52	48	48	4	
+000496e6	366e6	att_pack_error	att_packets.c	38	38	38	0	
+0004970c	3670c	init_att_core	att_packets.c	10	10	10	0	
+00049716	36716	att_uuid_expand	att_packets.c	70	68	68	2	
+0004975c	3675c	att_uuid_equal	att_packets.c	106	56	102	4	att_core.o/.text.find_transaction
+000497c6	367c6	att_set_callback	att_packets.c	6	6	6	0	
+000497cc	367cc	decode_att	att_packets.c	148	136	136	12	
+00049860	36860	set_att_mtu	att_packets.c	60	60	60	0	
+0004989c	3689c	get_att_mtu	att_packets.c	30	30	30	0	
+000498ba	368ba	att_send	att_packets.c	184	172	172	12	
+00049972	36972	att_respond	att_packets.c	72	66	66	6	
+000499ba	369ba	send_att_error	att_packets.c	18	16	16	2	
+000499cc	369cc	att_pack_mtu	att_packets.c	22	22	22	0	
+000499e2	369e2	att_pack_information	att_packets.c	36	36	36	0	
+00049a06	36a06	att_pack_ranges	att_packets.c	12	12	12	0	
+00049a12	36a12	att_pack_by_type	att_packets.c	28	28	28	0	
+00049a2e	36a2e	att_pack_read	att_packets.c	6	6	6	0	
+00049a34	36a34	att_pack_blob	att_packets.c	6	6	6	0	
+00049a3a	36a3a	att_pack_multiple	att_packets.c	6	6	6	0	
+00049a40	36a40	att_pack_groups	att_packets.c	28	28	28	0	
+00049a5c	36a5c	att_pack_prepare	att_packets.c	48	48	48	0	
+00049a8c	36a8c	att_pack_update	att_packets.c	30	30	30	0	
+00049aaa	36aaa	att_parse_mtu	att_packets.c	28	28	28	0	
+00049ac6	36ac6	att_mtu_response	att_packets.c	32	30	30	2	
+00049ae6	36ae6	att_parse_information	att_packets.c	42	10	34	8	profile_hooks.o/.text.apply_schedule_on_success
+00049b10	36b10	send_info	att_packets.c	82	70	70	12	
+00049b62	36b62	att_parse_find_value	att_packets.c	120	114	114	6	
+00049bda	36bda	send_handle_pairs	att_packets.c	66	54	54	12	
+00049c1c	36c1c	att_parse_type	att_packets.c	90	86	86	4	
+00049c76	36c76	att_type_response	att_packets.c	66	54	54	12	
+00049cb8	36cb8	att_parse_read	att_packets.c	28	28	28	0	
+00049cd4	36cd4	att_read_response	att_packets.c	50	42	42	8	
+00049d06	36d06	att_parse_blob	att_packets.c	42	10	42	0	att_packets.o/.text.parse_handles
+00049d30	36d30	att_blob_response	att_packets.c	48	42	42	6	
+00049d60	36d60	att_parse_multiple	att_packets.c	26	8	20	6	att_packets.o/.text.prefix
+00049d7a	36d7a	send_multiple	att_packets.c	56	48	48	8	
+00049db2	36db2	att_group_response	att_packets.c	66	54	54	12	
+00049df4	36df4	att_parse_write	att_packets.c	62	60	60	2	
+00049e32	36e32	send_write_ack	att_packets.c	12	10	10	2	
+00049e3e	36e3e	att_parse_prepare	att_packets.c	66	64	64	2	
+00049e80	36e80	send_prepared_ack	att_packets.c	48	42	42	6	
+00049eb0	36eb0	att_parse_execute	att_packets.c	20	20	20	0	
+00049ec4	36ec4	send_commit_ack	att_packets.c	12	10	10	2	
+00049ed0	36ed0	att_notify_packet	att_packets.c	50	42	42	8	
+00049f02	36f02	att_indicate_packet	att_packets.c	50	42	42	8	
+00049f34	36f34	ble_fit_interval	adv_task.c	60	42	52	8	profile_hooks.o/.text.apply_store_tagged
+00049f70	36f70	ble_adv_events	adv_task.c	288	238	284	4	transport_hooks.o/.text.apply_install_transport
+0004a090	37090	ble_adv_init	adv_task.c	578	416	416	162	
+0004a2d2	372d2	ble_create_advertiser	adv_task.c	230	194	222	8	hci_commands.o/.text.apply_hci_disconnect.isra.0
+0004a3b8	373b8	ble_make_scan_response	adv_packets.c	124	96	116	8	adv_packets.o/.text.advertising_mode
+0004a434	37434	ble_open_connection	adv_task.c	470	446	446	24	
+0004a60a	3760a	ble_accept_request	adv_task.c	334	304	304	30	
+0004a758	37758	ble_adv_release	adv_packets.c	70	60	60	10	
+0004a79e	3779e	ble_adv_next	adv_packets.c	68	46	46	22	
+0004a7e2	377e2	ble_aux_scan_request	adv_packets.c	702	220	698	4	l2cap_signal.o/.text.apply_process_signal_reply,ll_events.o/.text.stop_timer
+0004aaa0	37aa0	ble_aux_connect_request	adv_packets.c	348	192	316	32	adv_packets.o/.text.set_drive
+0004abfc	37bfc	ble_aux_chain	adv_packets.c	480	224	450	30	l2cap_data.o/.text.apply_pump_dynamic
+0004addc	37ddc	ble_aux_transmit	adv_packets.c	2476	804	1178	1298	adv_packets.o/.text.read_sender,adv_packets.o/.text.add_identity,adv_packets.o/.text.packet_delay,adv_packets.o/.text.add_power,adv_packets.o/.text.append,adv_packets.o/.text.random_address_bit
+0004b788	38788	ble_adv_transmit	adv_packets.c	1356	652	1352	4	adv_packets.o/.text.split_payload,adv_packets.o/.text.target_address,adv_packets.o/.text.notify_scanner,adv_packets.o/.text.finish_packet,adv_packets.o/.text.submit_response,smp_pairing.o/.text.apply_derive_dhkey
+0004bcd4	38cd4	ble_adv_resume	ble_advertiser.c	62	54	54	8	
+0004bd12	38d12	ble_find_advertiser	ble_advertiser.c	28	28	28	0	
+0004bd2e	38d2e	ble_adv_start	ble_advertiser.c	552	498	498	54	
+0004bf56	38f56	ble_stop_advertiser	ble_advertiser.c	88	72	72	16	
+0004bfae	38fae	ble_adv_request	ble_advertiser.c	288	228	228	60	
+0004c0ce	390ce	ble_adv_irq	adv_packets.c	1318	1082	1304	14	adv_packets.o/.text.set_channel
+0004c5f4	395f4	ble_adv_schedule	ble_advertiser.c	634	548	634	0	pin_drivers.o/.text.apply_radio_adc_defaults
+0004c86e	3986e	ble_adv_timeout	ble_advertiser.c	158	148	148	10	
+0004c90c	3990c	ble_set_context	ble_advertiser.c	6	6	6	0	
+0004c912	39912	controller_start	ble_advertiser.c	100	84	84	16	
+0004c976	39976	ble_update_expired	ble_advertiser.c	22	22	22	0	
+0004c98c	3998c	ble_set_parameter	ble_advertiser.c	6	6	6	0	
+0004c992	39992	ble_find_iso	ble_advertiser.c	32	32	32	0	
+0004c9b2	399b2	ble_start_update_timer	ble_advertiser.c	86	72	72	14	
+0004ca08	39a08	ble_start_control_timer	ble_advertiser.c	60	46	46	14	
+0004ca44	39a44	ble_start_data_timer	ble_advertiser.c	60	46	46	14	
+0004ca80	39a80	ble_reset_lengths	ble_advertiser.c	192	166	180	12	key_controls.o/.text.apply_highest_active_layer
+0004cb40	39b40	ll_payload_capacity	ll_parameters.c	90	88	88	2	
+0004cb9a	39b9a	ll_effective_limits	ll_parameters.c	338	284	336	2	ll_parameters.o/.text.pause_link
+0004ccec	39cec	ll_recalculate_time	ll_clock.c	200	176	176	24	
+0004cdb4	39db4	ll_timeout_events	ll_clock.c	46	46	46	0	
+0004cde2	39de2	ll_parse_header	ll_clock.c	52	52	52	0	
+0004ce16	39e16	ll_reset_sequence	ll_clock.c	12	12	12	0	
+0004ce22	39e22	ll_waiting_ack	ll_clock.c	40	36	36	4	
+0004ce4a	39e4a	ll_duplicate_packet	ll_clock.c	40	36	36	4	
+0004ce72	39e72	ll_advance_rx	ll_clock.c	80	58	58	22	
+0004cec2	39ec2	ll_advance_tx	ll_clock.c	62	40	40	22	
+0004cf00	39f00	ble_peripheral_count	ll_clock.c	34	30	30	4	
+0004cf22	39f22	ble_prepare_update	ll_clock.c	194	156	156	38	
+0004cfe4	39fe4	ll_initial_offset	ll_clock.c	174	132	168	6	ll_clock.o/.text.advance_counter
+0004d092	3a092	ll_align_intervals	ll_clock.c	250	220	220	30	
+0004d18c	3a18c	ll_avoid_overlap	ll_clock.c	458	302	446	12	ll_clock.o/.text.request_spacing,gatt_database.o/.text.value_security
+0004d356	3a356	ll_schedule_wake	ll_clock.c	116	74	74	42	
+0004d3ca	3a3ca	ll_notify_wake	ll_clock.c	250	188	188	62	
+0004d4c4	3a4c4	ll_queued_packets	ll_transmit.c	34	34	34	0	
+0004d4e6	3a4e6	ble_run_command	ll_sessions.c	114	110	110	4	
+0004d558	3a558	ll_advance_event	ll_schedule.c	920	824	912	8	ll_schedule.o/.text.receive_margin
+0004d8f0	3a8f0	ble_control_expired	ll_sessions.c	42	16	16	26	
+0004d91a	3a91a	ble_data_expired	ll_sessions.c	52	32	32	20	
+0004d94e	3a94e	ll_complete_event	ll_schedule.c	2020	1858	2020	0	ll_schedule.o/.text.advance_ticks.isra.0
+0004e132	3b132	ll_start_scheduled	ll_schedule.c	982	576	974	8	gap_service.o/.text.set_attribute_option
+0004e508	3b508	ll_choose_event	ll_schedule.c	644	302	632	12	ll_schedule.o/.text.skip_event,ll_schedule.o/.text.timed_out,ll_schedule.o/.text.add_ticks,ll_schedule.o/.text.difference
+0004e78c	3b78c	ll_on_deadline	ll_clock.c	98	86	86	12	
+0004e7ee	3b7ee	ll_close_connection	ll_events.c	270	160	266	4	bond.o/.text.reset_record
+0004e8fc	3b8fc	ble_find_connection	ll_transmit.c	30	26	26	4	
+0004e91a	3b91a	find_rx_slot	link_layer.c	54	48	48	6	
+0004e950	3b950	ll_allocate_rx	ll_sessions.c	168	156	156	12	
+0004e9f8	3b9f8	ll_allocate_connection	ll_sessions.c	212	174	174	38	
+0004eacc	3bacc	ll_release_rx	ll_sessions.c	50	40	40	10	
+0004eafe	3bafe	ll_remove_connection	ll_sessions.c	144	116	116	28	
+0004eb8e	3bb8e	ll_reset_parameters	ll_events.c	20	20	20	0	
+0004eba2	3bba2	ll_periodic_channel	ll_clock.c	610	218	526	84	ll_clock.o/.text.set_clock_margin,ll_clock.o/.text.wake_tick
+0004ee04	3be04	ble_channel_count	ll_clock.c	90	40	86	4	ll_clock.o/.text.minimum_gap.isra.0
+0004ee5e	3be5e	ll_count_channels	ll_clock.c	84	30	30	54	
+0004eeb2	3beb2	radio_restart_adv	ll_events.c	320	290	290	30	
+0004eff2	3bff2	ll_reset_initiator	ll_events.c	66	62	62	4	
+0004f034	3c034	ble_cancel_initiator	ll_events.c	154	110	146	8	key_controls.o/.text.apply_set_layer_bits
+0004f0ce	3c0ce	ll_periodic_transmit	ll_periodic.c	1520	226	1096	424	ll_periodic.o/.text.fragment,ll_periodic.o/.text.select_channel
+0004f6be	3c6be	ll_periodic_tick	ll_periodic.c	570	434	506	64	ll_periodic.o/.text.wait_ready
+0004f8f8	3c8f8	ble_reschedule_adv	ll_periodic.c	18	18	18	0	
+0004f90a	3c90a	ll_reserved_2	ll_aux.c	4	4	4	0	
+0004f90e	3c90e	ll_check_handle	ll_aux.c	20	20	20	0	
+0004f922	3c922	forward_4f922	ll_aux.c	4	2	2	2	
+0004f926	3c926	ll_reply_parameters	ll_aux.c	46	46	46	0	
+0004f954	3c954	ll_connection_complete	ll_aux.c	148	126	126	22	
+0004f9e8	3c9e8	ll_power_changed	ll_aux.c	138	134	134	4	
+0004fa72	3ca72	ll_path_changed	ll_aux.c	106	104	104	2	
+0004fadc	3cadc	ll_channel_method	ll_aux.c	34	34	34	0	
+0004fafe	3cafe	ll_advertising_end	ll_aux.c	56	54	54	2	
+0004fb36	3cb36	ll_scan_timeout	ll_aux.c	16	16	16	0	
+0004fb46	3cb46	ll_sync_lost	ll_aux.c	46	46	46	0	
+0004fb74	3cb74	ll_sync_event	ll_aux.c	36	36	36	0	
+0004fb98	3cb98	ll_phy_updated	ll_aux.c	64	64	64	0	
+0004fbd8	3cbd8	ll_extended_complete	ll_aux.c	390	374	374	16	
+0004fd5e	3cd5e	ll_report_lengths	ll_aux.c	46	46	46	0	
+0004fd8c	3cd8c	ll_remote_parameters	ll_aux.c	64	64	64	0	
+0004fdcc	3cdcc	ll_key_request	ll_aux.c	46	46	46	0	
+0004fdfa	3cdfa	ll_remote_features	ll_aux.c	48	48	48	0	
+0004fe2a	3ce2a	ll_param_changed	ll_aux.c	56	56	56	0	
+0004fe62	3ce62	ll_adv_timeout	ll_aux.c	102	78	78	24	
+0004fec8	3cec8	ll_initiator_cancelled	ll_aux.c	98	80	80	18	
+0004ff2a	3cf2a	ll_reserved_31	ll_aux.c	4	4	4	0	
+0004ff2e	3cf2e	ll_reserved_34	ll_aux.c	4	4	4	0	
+0004ff32	3cf32	ll_reserved_8	ll_aux.c	4	4	4	0	
+0004ff36	3cf36	ll_reserved_9	ll_aux.c	4	4	4	0	
+0004ff3a	3cf3a	ll_reserved_11	ll_aux.c	4	4	4	0	
+0004ff3e	3cf3e	ll_reserved_13	ll_aux.c	4	4	4	0	
+0004ff42	3cf42	ll_reserved_15	ll_aux.c	4	4	4	0	
+0004ff46	3cf46	ll_reserved_19	ll_aux.c	4	4	4	0	
+0004ff4a	3cf4a	ll_reserved_21	ll_aux.c	4	4	4	0	
+0004ff4e	3cf4e	ll_reserved_22	ll_aux.c	4	4	4	0	
+0004ff52	3cf52	ll_reserved_23	ll_aux.c	4	4	4	0	
+0004ff56	3cf56	ll_reserved_24	ll_aux.c	4	4	4	0	
+0004ff5a	3cf5a	ll_reserved_27	ll_aux.c	4	4	4	0	
+0004ff5e	3cf5e	ll_reserved_28	ll_aux.c	4	4	4	0	
+0004ff62	3cf62	ll_reserved_29	ll_aux.c	4	4	4	0	
+0004ff66	3cf66	ll_reserved_30	ll_aux.c	4	4	4	0	
+0004ff6a	3cf6a	ll_dispatch_event	ll_events.c	410	392	392	18	
+00050104	3d104	ll_post_event	ll_sessions.c	66	66	66	0	
+00050146	3d146	ll_deliver_packet	ll_sessions.c	142	138	138	4	
+000501d4	3d1d4	ble_use_identity	ll_sessions.c	80	24	76	4	ll_sessions.o/.text.expire,profile_hooks.o/.text.apply_read_radio_a
+00050224	3d224	ll_arm_identity	ll_sessions.c	18	18	18	0	
+00050236	3d236	ble_refresh_identity	ll_sessions.c	94	54	54	40	
+00050294	3d294	ble_store_identity	ll_sessions.c	348	332	332	16	
+000503f0	3d3f0	ble_remove_identities	ll_sessions.c	84	80	80	4	
+00050444	3d444	ble_clear_addresses	ll_sessions.c	20	20	20	0	
+00050458	3d458	controller_poll	ll_sessions.c	334	314	314	20	
+000505a6	3d5a6	controller_update	ll_clock.c	318	126	288	30	bond.o/.text.apply_bond_central_connected
+000506e4	3d6e4	ll_update_margin	ll_clock.c	28	28	28	0	
+00050700	3d700	ll_control_step	ll_exchange.c	1522	1436	1436	86	
+00050cf2	3dcf2	ll_classify_channels	ll_exchange.c	268	230	260	8	ll_exchange.o/.text.enable_transmit
+00050dfe	3ddfe	controller_process	ll_exchange.c	2366	1950	2226	140	ll_exchange.o/.text.packet_mode,ll_exchange.o/.text.reject,ll_exchange.o/.text.take
+0005173c	3e73c	register_controller	identity.c	58	54	54	4	
+00051776	3e776	make_resolvable_address	identity.c	156	140	140	16	
+00051812	3e812	initialize_addresses	identity.c	302	114	298	4	identity.o/.text.generate_address,gap_advertising.o/.text.register_advertising_handlers
+00051940	3e940	shift_right64	wide_shifts.c	44	38	38	6	
+0005196c	3e96c	shift_left64	wide_shifts.c	44	38	38	6	
+00051998	3e998	u64_quotient	number.c	920	150	752	168	number.o/.text.pack,number.o/.text.compare_bits
+00051d30	3ed30	u64_remainder	number.c	910	124	124	786	
+000520be	3f0be	f64_add	number.c	1840	16	16	1824	
+000527ee	3f7ee	f64_div	number.c	1460	18	18	1442	
+00052da2	3fda2	f64_cmp_ge	number.c	174	18	164	10	number.o/.text.to_word,number.o/.text.__lshrdi3
+00052e50	3fe50	f64_cmp_le	number.c	182	18	18	164	
+00052f06	3ff06	f64_mul	number.c	1208	18	18	1190	
+000533be	403be	f64_sub	number.c	1854	22	22	1832	
+00053afc	40afc	f64_to_i32	number.c	104	18	94	10	libc.o/.text.random_storage
+00053b64	40b64	f64_to_u32	number.c	92	18	90	2	smp_pairing.o/.text.apply_get_pair_features
+00053bc0	40bc0	i32_to_f64	number.c	114	18	18	96	
+00053c32	40c32	u32_to_f64	number.c	104	18	18	86	
+00053c9a	40c9a	f32_add	number.c	874	32	32	842	
+00054004	41004	f32_div	number.c	690	34	668	22	number.o/.text.sum,l2cap_data.o/.text.apply_stream_credit_event
+000542b6	412b6	f32_cmp_le	number.c	140	24	120	20	libc.o/.text.grow
+00054342	41342	f32_mul	number.c	660	34	652	8	number.o/.text.scale,smp_pairing.o/.text.apply_make_private_address
+000545d6	415d6	f32_sub	number.c	904	36	782	122	bond.o/.text.apply_bond_gap_event
+0005495e	4195e	f32_to_u32	number.c	86	20	82	4	number.o/.text.from_word,number.o/.rodata.binary64
+000549b4	419b4	i32_to_f32	number.c	198	28	28	170	
+00054a7a	41a7a	u32_to_f32	number.c	206	28	28	178	
+00054b48	41b48	f32_to_f64	number.c	172	106	150	22	number.o/.text.__ashldi3
+00054bf4	41bf4	f64_to_f32	number.c	362	84	316	46	number.o/.text.unpack,number.o/.rodata.single
+00054d5e	41d5e	leading_zero_count	number.c	118	22	22	96	
+00054dd4	41dd4	cfg_allocate	libc.c	10	2	2	8	
+00054dde	41dde	cfg_release	libc.c	10	2	2	8	
+00054de8	41de8	cfg_pixel_copy	libc.c	182	178	178	4	
+00054e9e	41e9e	move_region	libc.c	74	62	62	12	
+00054ee8	41ee8	free_in	libc.c	164	102	160	4	libc.o/.text.copy_group
+00054f8c	41f8c	allocate_in	libc.c	206	124	190	16	hid_task.o/.text.advertise_again
+0005505a	4205a	radio_seed	libc.c	90	26	26	64	
+000550b4	420b4	rand31	libc.c	136	74	104	32	libc.o/.text.local_alloc,libc.o/.text.local_free
+0005513c	4213c	extend_heap	libc.c	50	48	48	2	
+0005516e	4216e	heap_lock	libc.c	2	2	2	0	
+00055170	42170	heap_unlock	libc.c	2	2	2	0	
+20000090	00094	default_trap	storage.c	2	2	2	0	
+20000092	00096	serial_begin	storage.c	18	4	4	14	
+200000a4	000a8	serial_stop	storage.c	14	4	4	10	
+200000b2	000b6	serial_receive	storage.c	14	4	4	10	
+200000c0	000c4	serial_send	storage.c	14	4	4	10	
+200000ce	000d2	serial_address	storage.c	72	66	66	6	
+20000116	0011a	serial_poll	storage.c	56	56	56	0	
+2000014e	00152	page_operation	storage.c	874	834	834	40	
+200004b8	004bc	copy_bytes	ram_base.c	32	32	32	0	
+200004d8	004dc	copy_words	ram_base.c	24	4	16	8	ram_base.o/.text.apply_selected_link_bit
+200004f0	004f4	low_fill	ram_base.c	18	18	18	0	
+20000502	00506	gap_attribute_length	ram_base.c	20	20	20	0	
+20000516	0051a	clone_bytes	ram_base.c	50	48	48	2	
+20000548	0054c	equal_bytes	ram_base.c	46	42	42	4	
+20000576	0057a	reverse_sequence	ram_base.c	28	22	22	6	
+20000592	00596	ble_all_equal	ram_base.c	34	28	28	6	
+200005b4	005b8	poll_task_timers	task_loop.c	308	248	248	60	
+200006e8	006ec	service_tasks	task_loop.c	476	374	454	22	task_loop.o/.text.sample_counter
+200008c4	008c8	read_downcounter	task_loop.c	50	2	34	16	storage.o/.text.write_serial_byte
+200008f6	008fa	read_stable_clock	task_loop.c	24	18	18	6	
+2000090e	00912	unidentified_constant_ff	callbacks.c	6	6	6	0	
+20000914	00918	radio_has_peer	radio_ram.c	78	74	74	4	
+20000962	00966	radio_run_block	radio_ram.c	434	220	414	20	storage.o/.text.erase_span,radio_ram.o/.text.wait_for_sample
+20000b14	00b18	radio_modem_events	radio_ram.c	256	224	224	32	
+20000c14	00c18	radio_irq_a	radio_ram.c	74	74	74	0	
+20000c5e	00c62	radio_finish_packet	radio_ram.c	58	48	48	10	
+20000c98	00c9c	radio_decode	radio_ram.c	158	148	148	10	
+20000d36	00d3a	radio_turnaround	radio_ram.c	248	208	208	40	
+20000e2e	00e32	radio_scan_channels	radio_ram.c	408	366	408	0	storage.o/.text.finish_transfer
+20000fc6	00fca	radio_timer_events	radio_ram.c	490	402	436	54	radio_ram.o/.text.start_modem
+200011b0	011b4	radio_irq_b	radio_ram.c	74	74	74	0	
+200011fa	011fe	radio_hop_step	radio_ram.c	110	90	90	20	
+20001268	0126c	radio_follow_hops	radio_ram.c	152	138	138	14	
+20001300	01304	radio_probe_ready	radio_ram.c	164	148	148	16	
+200013a4	013a8	radio_sample_wait	radio_ram.c	50	16	50	0	storage.o/.text.start_transfer
+200013d6	013da	pool_reserve	pool.c	198	178	178	20	
+2000149c	014a0	pool_release	pool.c	216	212	212	4	
+20001574	01578	prepare_fragment	link_layer.c	300	224	298	2	link_layer.o/.text.select_enabled
+200016a0	016a4	enqueue_received	link_layer.c	220	196	196	24	
+2000177c	01780	can_extend_event	link_layer.c	198	154	186	12	storage.o/.text.read_serial_byte
+20001842	01846	radio_wait_timeout	ram_services.c	12	10	10	2	
+2000184e	01852	hop_channel	link_layer.c	166	48	112	54	link_layer.o/.text.time_to_deadline
+200018f4	018f8	event_channel	link_layer.c	618	154	594	24	rtc.o/.text.apply_rtc_deep_sleep,ram_services.o/.text.led_dma_body,ram_base.o/.text.apply_reset_time
+20001b5e	01b62	radio_address_matches	ram_services.c	108	106	106	2	
+20001bca	01bce	radio_find_session	ram_services.c	84	78	78	6	
+20001c1e	01c22	radio_match_second_key	ram_services.c	60	54	54	6	
+20001c5a	01c5e	radio_match_first_key	ram_services.c	60	54	54	6	
+20001c96	01c9a	rtc_light_sleep	rtc.c	64	60	60	4	
+20001cd6	01cda	rtc_deep_sleep	rtc.c	320	8	126	194	ram_services.o/.text.gpio_a_body,ram_services.o/.text.gpio_b_body
+20001e16	01e1a	delay_boot	ram_base.c	14	14	14	0	
+20001e24	01e28	rtc_delay	ram_base.c	16	14	14	2	
+20001e34	01e38	soft_reset	ram_services.c	62	22	62	0	ram_base.o/.text.apply_copy_words
+20001e72	01e76	reset_and_halt	ram_services.c	76	54	54	22	
+20001ebe	01ec2	high_delay	ram_base.c	38	34	34	4	
+20001ee4	01ee8	gpio_a_interrupt	ram_services.c	56	6	54	2	ram_services.o/.text.request_reset.constprop.0
+20001f1c	01f20	gpio_b_interrupt	ram_services.c	52	6	6	46	
+20001f50	01f54	discard_formatted_char	callbacks.c	2	2	2	0	
+20001f52	01f56	release_led_bus	led_bus.c	190	162	162	28	
+20002010	02014	led_dma_done	ram_services.c	2	2	2	0	
+20002012	02016	led_dma_interrupt	ram_services.c	70	6	6	64	
+20002058	0205c	stable_counter	ram_base.c	14	2	2	12	
+20002066	0206a	ticks	ram_base.c	76	48	76	0	ram_base.o/.text.apply_stable_counter
+200020b2	020b6	ticks16	ram_base.c	16	16	16	0	
+200020c2	020c6	elapsed16	ram_base.c	24	24	24	0	
+200020da	020de	elapsed_ticks	ram_base.c	20	20	20	0	
+200020ee	020f2	reset_time	ram_base.c	16	2	2	14	
+200020fe	02102	process_events	ram_base.c	4	4	4	0	
+20002102	02106	usb_fast_interrupt	ram_services.c	12	12	12	0	
+2000210e	02112	run_main_callback	ram_services.c	26	22	22	4	
+20002128	0212c	update_record	ram_base.c	80	52	52	28	
+20002178	0217c	cfg_load_record	ram_base.c	16	16	16	0	
+20002188	0218c	link_valid	ram_base.c	20	20	20	0	
+2000219c	021a0	test_link	ram_base.c	56	32	32	24	
+200021d4	021d8	selected_link_bit	ram_base.c	6	4	4	2	
+200021da	021de	refresh_record	ram_base.c	20	10	10	10	
+200021ee	021f2	rtc_interrupt	rtc.c	22	22	22	0	
+20002204	02208	link_for_slot	ram_base.c	34	10	10	24	
+20002226	0222a	rf_start_receive	rf_io.c	68	66	66	2	
+2000226a	0226e	rf_send_entry	rf_io.c	424	392	392	32	
